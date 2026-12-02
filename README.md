@@ -1,6 +1,6 @@
 # LAB_MOVIEWSPACE
 
-# Django Lab · Build a Movie Website named "MovieSpace"
+# Build a Movie Website named "MovieSpace"
 
 Build a movie website inspired by IMDb. Visitors can discover movies, explore their casts, write reviews, and manage the movies and actors on the site. Build the whole site without accounts, login, or authentication.
 
