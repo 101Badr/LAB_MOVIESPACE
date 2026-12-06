@@ -1,0 +1,44 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>{% block title %}MovieSpace{% endblock %}</title>
+
+    <link rel="stylesheet" href="{% static 'main/style.css' %}">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container nav-content">
+
+            <a href="{% url 'home' %}" class="logo">
+                Movie<span>Space</span>
+            </a>
+
+            <nav>
+                <a href="{% url 'home' %}">Home</a>
+                <a href="{% url 'all_movies' %}">Movies</a>
+                <a href="{% url 'all_actors' %}">Actors</a>
+               
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+        {% block content %}
+        {% endblock %}
+    </main>
+
+    <footer class="footer">
+        <a href="{% url 'home' %}">MovieSpace</a>
+        <p>Your world of cinema.</p>
+        <p>&copy; 2026 MovieSpace. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
