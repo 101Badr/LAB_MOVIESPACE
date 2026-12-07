@@ -2,6 +2,8 @@ from django.shortcuts import render, get_object_or_404 , redirect
 from django.db.models import Count
 from .models import Actor
 from .forms import ActorForm
+from django.core.paginator import Paginator
+from django.contrib import messages
 
 
 def all_actors(request):
@@ -15,8 +17,12 @@ def all_actors(request):
     if q:
         actors = actors.filter(name__icontains=q)
 
+    paginator = Paginator(actors, 6)
+    page_obj = paginator.get_page(request.GET.get("page"))
+
     context = {
-        "actors": actors,
+        "actors": page_obj,
+        "page_obj": page_obj,
         "q": q,
     }
 
@@ -44,6 +50,7 @@ def add_actor(request):
 
         if form.is_valid():
             actor = form.save()
+            messages.success(request, "Actor added successfully.")
             return redirect("actor_detail", actor_id=actor.id)
 
     else:
@@ -71,6 +78,7 @@ def edit_actor(request, actor_id):
 
         if form.is_valid():
             form.save()
+            messages.success(request, "Actor updated successfully.")
             return redirect("actor_detail", actor_id=actor.id)
 
     else:
@@ -92,6 +100,7 @@ def delete_actor(request, actor_id):
 
     if request.method == "POST":
         actor.delete()
+        messages.success(request, "Actor deleted successfully.")
         return redirect("all_actors")
 
     return render(

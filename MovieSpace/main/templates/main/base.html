@@ -3,6 +3,9 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/choices.js@11.1.0/public/assets/styles/choices.min.css">
+
+<script src="https://cdn.jsdelivr.net/npm/choices.js@11.1.0/public/assets/scripts/choices.min.js"></script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
@@ -29,6 +32,16 @@
         </div>
     </header>
 
+    {% if messages %}
+        <div class="messages-container">
+            {% for message in messages %}
+                <div class="alert alert-{{ message.tags }}">
+                    {{ message }}
+                </div>
+            {% endfor %}
+        </div>
+    {% endif %}
+
     <main>
         {% block content %}
         {% endblock %}
@@ -39,6 +52,23 @@
         <p>Your world of cinema.</p>
         <p>&copy; 2026 MovieSpace. All rights reserved.</p>
     </footer>
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        const categorySelect = document.getElementById("category-select");
+
+        if (categorySelect) {
+            new Choices(categorySelect, {
+                removeItemButton: true,
+                searchEnabled: true,
+                placeholder: true,
+                placeholderValue: "Select categories",
+                searchPlaceholderValue: "Search categories...",
+                itemSelectText: "",
+                shouldSort: false
+            });
+        }
+    });
+</script>
 
 </body>
 </html>

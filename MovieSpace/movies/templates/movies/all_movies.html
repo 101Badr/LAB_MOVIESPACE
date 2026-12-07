@@ -19,12 +19,19 @@
    <form method="GET" class="filter-form">
     <input type="text" name="q" value="{{ q }}" placeholder="Search movies...">
 
-    <select name="category">
-        <option value="">All Categories</option>
+    
+<div class="category-filters">
+    <label for="category-select" class="filter-label">Categories</label>
+
+    <select name="category" id="category-select" multiple>
         {% for value, label in categories %}
-            <option value="{{ value }}" {% if selected_category == value %}selected{% endif %}>{{ label }}</option>
+            <option value="{{ value }}"
+                {% if value in selected_categories %}selected{% endif %}>
+                {{ label }}
+            </option>
         {% endfor %}
     </select>
+</div>
 
     <select name="age_rating">
         <option value="">All Age Ratings</option>
@@ -63,6 +70,12 @@
     {% endif %}
 </div>
 
+
+{% if page_obj.has_other_pages %}
+
+{% endif %}
+
+
 <p>
     {{ movie.release_year }} ·
     {{ movie.get_category_display }}
@@ -83,6 +96,24 @@
         {% endfor %}
 
     </div>
+<div class="pagination">
+
+    {% if page_obj.has_previous %}
+        <a href="?q={{ q|urlencode }}{% for category in selected_categories %}&category={{ category|urlencode }}{% endfor %}&age_rating={{ selected_age_rating|urlencode }}&page={{ page_obj.previous_page_number }}" class="btn-secondary">
+            Previous
+        </a>
+    {% endif %}
+
+    <span class="page-info">
+        Page {{ page_obj.number }} of {{ page_obj.paginator.num_pages }}
+    </span>
+
+    {% if page_obj.has_next %}
+        <a href="?q={{ q|urlencode }}{% for category in selected_categories %}&category={{ category|urlencode }}{% endfor %}&age_rating={{ selected_age_rating|urlencode }}&page={{ page_obj.next_page_number }}" class="btn">
+            Next
+        </a>
+    {% endif %}
+</div>
 
 </section>
 

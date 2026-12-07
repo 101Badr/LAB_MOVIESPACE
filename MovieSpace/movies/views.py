@@ -2,40 +2,48 @@ from django.shortcuts import render, get_object_or_404, redirect
 from django.views.decorators.http import require_POST
 from .models import Movie, MovieImage
 from django.db.models import Avg, Count
+from django.core.paginator import Paginator
 from .forms import MovieForm, ReviewForm, MovieImageForm
 from urllib.parse import urlparse, parse_qs
+from django.contrib import messages
+
 
 
 def all_movies(request):
 
     movies = Movie.objects.annotate(
-    average_rating=Avg("reviews__score"),
-    reviews_count=Count("reviews")
-).order_by("-release_year")
+        average_rating=Avg("reviews__score"),
+        reviews_count=Count("reviews")
+    ).order_by("-release_year")
 
     q = request.GET.get("q", "")
-    category = request.GET.get("category", "")
+    categories = request.GET.getlist("category")
     age_rating = request.GET.get("age_rating", "")
 
     if q:
         movies = movies.filter(title__icontains=q)
 
-    if category:
-        movies = movies.filter(category=category)
+    if categories:
+        movies = movies.filter(category__in=categories)
 
     if age_rating:
         movies = movies.filter(age_rating=age_rating)
 
+    paginator = Paginator(movies, 4)
+    page_obj = paginator.get_page(request.GET.get("page"))
+
     context = {
-        "movies": movies,
+        "movies": page_obj,
+        "page_obj": page_obj,
         "categories": Movie.Category.choices,
         "age_ratings": Movie.AgeRating.choices,
         "q": q,
-        "selected_category": category,
+        "selected_categories": categories,
         "selected_age_rating": age_rating,
     }
 
     return render(request, "movies/all_movies.html", context)
+
 
 def get_youtube_embed_url(url):
     if not url:
@@ -82,6 +90,7 @@ def movie_detail(request, movie_id):
             review.movie = movie
 
             review.save()
+            messages.success(request, "Review submitted successfully.")
 
             return redirect("movie_detail", movie_id=movie.id)
 
@@ -108,6 +117,7 @@ def add_movie(request):
 
         if form.is_valid():
             movie = form.save()
+            messages.success(request, "Movie added successfully.")
             return redirect("movie_detail", movie_id=movie.id)
 
     else:
@@ -145,6 +155,7 @@ def edit_movie(request, movie_id):
                 photo.movie = movie
 
                 photo.save()
+                messages.success(request, "Gallery image added successfully.")
 
                 return redirect("edit_movie", movie_id=movie.id)
 
@@ -159,6 +170,7 @@ def edit_movie(request, movie_id):
             if form.is_valid():
 
                 form.save()
+                messages.success(request, "Movie updated successfully.")
 
                 return redirect("movie_detail", movie_id=movie.id)
 
@@ -185,6 +197,7 @@ def delete_movie(request, movie_id):
 
     if request.method == "POST":
         movie.delete()
+        messages.success(request, "Movie deleted successfully.")
         return redirect("all_movies")
 
     return render(
@@ -205,6 +218,7 @@ def delete_movie_image(request, movie_id, image_id):
     )
 
     photo.delete()
+    messages.success(request, "Gallery image deleted successfully.")
 
     return redirect("edit_movie", movie_id=movie.id)
 
