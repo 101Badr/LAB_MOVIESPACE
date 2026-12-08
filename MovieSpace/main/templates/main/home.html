@@ -4,6 +4,7 @@
 
 {% block content %}
 
+
 <section class="hero">
     <div class="hero-backgrounds" aria-hidden="true">
         {% for movie in recent_movies %}
@@ -16,6 +17,31 @@
             {% endif %}
         {% endfor %}
     </div>
+    {% if user.is_authenticated %}
+
+    <div class="container hero-welcome">
+
+        <div class="welcome-glass">
+
+            <span class="welcome-avatar">
+                {{ user.username|first|upper }}
+            </span>
+
+            <span class="welcome-name">
+                Hi, {{ user.username }}
+            </span>
+
+            {% if user.is_superuser %}
+                <span class="admin-badge">ADMIN</span>
+            {% else %}
+                <span class="user-badge">USER</span>
+            {% endif %}
+
+        </div>
+
+    </div>
+
+{% endif %}
 
     <div class="hero-overlay"></div>
 

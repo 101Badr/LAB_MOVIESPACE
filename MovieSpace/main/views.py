@@ -1,9 +1,10 @@
 from django.shortcuts import render
 from django.db.models import Count
-
 from movies.models import Movie, Review
 from actors.models import Actor
-
+from django.shortcuts import redirect
+from django.contrib.auth.forms import UserCreationForm
+from django.contrib import messages
 
 def home(request):
 
@@ -22,3 +23,28 @@ def home(request):
     }
 
     return render(request, "main/home.html", context)
+
+def register(request):
+
+    if request.method == "POST":
+
+        form = UserCreationForm(request.POST)
+
+        if form.is_valid():
+            form.save()
+
+            messages.success(
+                request,
+                "Account created successfully. Please log in."
+            )
+
+            return redirect("login")
+
+    else:
+        form = UserCreationForm()
+
+    return render(
+        request,
+        "main/register.html",
+        {"form": form}
+    )

@@ -1,5 +1,6 @@
 from django.db import models
 from actors.models import Actor
+from django.conf import settings
 
 
 class Movie(models.Model):
@@ -57,6 +58,13 @@ class Review(models.Model):
         on_delete=models.CASCADE,
         related_name="reviews"
     )
+    user = models.ForeignKey(
+    settings.AUTH_USER_MODEL,
+    on_delete=models.SET_NULL,
+    null=True,
+    blank=True,
+    related_name="reviews"
+)
     text = models.TextField()
     score = models.PositiveSmallIntegerField(
         choices=SCORE_CHOICES

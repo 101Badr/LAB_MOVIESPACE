@@ -6,6 +6,9 @@ from django.core.paginator import Paginator
 from .forms import MovieForm, ReviewForm, MovieImageForm
 from urllib.parse import urlparse, parse_qs
 from django.contrib import messages
+from django.contrib.auth.views import redirect_to_login
+from django.contrib.auth.decorators import login_required
+from django.core.exceptions import PermissionDenied
 
 
 
@@ -72,14 +75,25 @@ def get_youtube_embed_url(url):
 def movie_detail(request, movie_id):
 
     movie = get_object_or_404(
-    Movie.objects.annotate(
-        average_rating=Avg("reviews__score"),
-        reviews_count=Count("reviews")
-    ),
-    id=movie_id
-)
+        Movie.objects.annotate(
+            average_rating=Avg("reviews__score"),
+            reviews_count=Count("reviews")
+        ),
+        id=movie_id
+    )
 
     if request.method == "POST":
+
+        if not request.user.is_authenticated:
+
+            messages.warning(
+                request,
+                "Please log in to write a review."
+            )
+
+            return redirect_to_login(
+                request.get_full_path()
+            )
 
         form = ReviewForm(request.POST)
 
@@ -88,11 +102,19 @@ def movie_detail(request, movie_id):
             review = form.save(commit=False)
 
             review.movie = movie
+            review.user = request.user
 
             review.save()
-            messages.success(request, "Review submitted successfully.")
 
-            return redirect("movie_detail", movie_id=movie.id)
+            messages.success(
+                request,
+                "Review submitted successfully."
+            )
+
+            return redirect(
+                "movie_detail",
+                movie_id=movie.id
+            )
 
     else:
         form = ReviewForm()
@@ -106,10 +128,17 @@ def movie_detail(request, movie_id):
         "trailer_embed_url": get_youtube_embed_url(movie.trailer_url),
     }
 
-    return render(request, "movies/movie_detail.html", context)
+    return render(
+        request,
+        "movies/movie_detail.html",
+        context
+    )
 
-
+@login_required
 def add_movie(request):
+
+    if not request.user.is_superuser:
+        raise PermissionDenied
 
     if request.method == "POST":
 
@@ -131,7 +160,11 @@ def add_movie(request):
 
     return render(request, "movies/movie_form.html", context)
 
+@login_required
 def edit_movie(request, movie_id):
+
+    if not request.user.is_superuser:
+        raise PermissionDenied
 
     movie = get_object_or_404(Movie, id=movie_id)
 
@@ -190,8 +223,11 @@ def edit_movie(request, movie_id):
 
     return render(request, "movies/movie_form.html", context)
 
-
+@login_required
 def delete_movie(request, movie_id):
+
+    if not request.user.is_superuser:
+        raise PermissionDenied
 
     movie = get_object_or_404(Movie, id=movie_id)
 
@@ -205,9 +241,11 @@ def delete_movie(request, movie_id):
         "movies/delete_movie.html",
         {"movie": movie}
     )
-
+@login_required
 @require_POST
 def delete_movie_image(request, movie_id, image_id):
+    if not request.user.is_superuser:
+        raise PermissionDenied
 
     movie = get_object_or_404(Movie, id=movie_id)
 

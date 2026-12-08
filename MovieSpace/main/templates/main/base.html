@@ -23,11 +23,39 @@
             </a>
 
             <nav>
-                <a href="{% url 'home' %}">Home</a>
-                <a href="{% url 'all_movies' %}">Movies</a>
-                <a href="{% url 'all_actors' %}">Actors</a>
-               
-            </nav>
+
+    <a href="{% url 'home' %}">Home</a>
+    <a href="{% url 'all_movies' %}">Movies</a>
+    <a href="{% url 'all_actors' %}">Actors</a>
+
+    {% if user.is_authenticated %}
+
+        {% if user.is_superuser %}
+    <span class="admin-badge">ADMIN</span>
+{% else %}
+    <span class="user-badge">USER</span>
+{% endif %}
+
+        <form method="POST"
+              action="{% url 'logout' %}">
+
+            {% csrf_token %}
+
+            <button type="submit" class="btn">
+                Logout
+            </button>
+
+        </form>
+
+    {% else %}
+
+        <a href="{% url 'login' %}">Login</a>
+
+        <a href="{% url 'register' %}">Register</a>
+
+    {% endif %}
+
+</nav>
 
         </div>
     </header>

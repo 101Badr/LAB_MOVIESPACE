@@ -10,9 +10,13 @@
 
     <h2>All Movies</h2>
 
+    {% if user.is_superuser %}
+
     <a href="{% url 'add_movie' %}" class="btn">
         + Add Movie
     </a>
+
+{% endif %}
 
 </div>
 

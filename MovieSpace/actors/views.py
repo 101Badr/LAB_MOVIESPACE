@@ -4,6 +4,8 @@ from .models import Actor
 from .forms import ActorForm
 from django.core.paginator import Paginator
 from django.contrib import messages
+from django.contrib.auth.decorators import login_required
+from django.core.exceptions import PermissionDenied
 
 
 def all_actors(request):
@@ -41,8 +43,10 @@ def actor_detail(request, actor_id):
     }
 
     return render(request, "actors/actor_detail.html", context)
-
+@login_required
 def add_actor(request):
+    if not request.user.is_superuser:
+        raise PermissionDenied
 
     if request.method == "POST":
 
@@ -64,7 +68,10 @@ def add_actor(request):
 
     return render(request, "actors/actor_form.html", context)
 
+@login_required
 def edit_actor(request, actor_id):
+    if not request.user.is_superuser:
+        raise PermissionDenied
 
     actor = get_object_or_404(Actor, id=actor_id)
 
@@ -93,8 +100,10 @@ def edit_actor(request, actor_id):
 
     return render(request, "actors/actor_form.html", context)
 
-
+@login_required
 def delete_actor(request, actor_id):
+    if not request.user.is_superuser:
+        raise PermissionDenied
 
     actor = get_object_or_404(Actor, id=actor_id)
 
