@@ -1,0 +1,71 @@
+{% extends 'main/base.html' %}
+
+{% block title %}Edit Profile | MovieSpace{% endblock %}
+
+{% block content %}
+
+<div class="edit-profile-container">
+
+    <div class="edit-profile-card">
+
+        <div class="edit-profile-header">
+            <h1>Edit Profile</h1>
+            <p>Update your personal information</p>
+        </div>
+
+        <form method="POST" enctype="multipart/form-data">
+
+            {% csrf_token %}
+
+            {{ user_form.non_field_errors }}
+            {{ profile_form.non_field_errors }}
+
+            <div class="edit-profile-field">
+                <label>Profile Image</label>
+                {{ profile_form.image }}
+                {{ profile_form.image.errors }}
+            </div>
+
+            <div class="edit-profile-field">
+                <label>Email Address</label>
+                {{ user_form.email }}
+                {{ user_form.email.errors }}
+            </div>
+
+            <div class="edit-profile-field">
+                <label>Phone Number</label>
+                {{ profile_form.phone }}
+                {{ profile_form.phone.errors }}
+            </div>
+
+            <div class="edit-profile-field">
+                <label>Birth Date</label>
+                {{ profile_form.birth_date }}
+                {{ profile_form.birth_date.errors }}
+            </div>
+
+            <div class="edit-profile-field">
+                <label>About Me</label>
+                {{ profile_form.bio }}
+                {{ profile_form.bio.errors }}
+            </div>
+
+            <div class="edit-profile-actions">
+
+                <button type="submit" class="save-profile-btn">
+                    Save Changes
+                </button>
+
+                <a href="{% url 'profile' %}" class="cancel-profile-btn">
+                    Cancel
+                </a>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</div>
+
+{% endblock %}

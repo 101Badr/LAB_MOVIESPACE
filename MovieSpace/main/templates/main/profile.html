@@ -1,0 +1,144 @@
+{% extends 'main/base.html' %}
+
+{% block content %}
+
+<div class="profile-container">
+
+    <div class="profile-card">
+
+        <div class="profile-cover"></div>
+
+        <div class="profile-header">
+
+            {% if profile.image %}
+                <img src="{{ profile.image.url }}" class="profile-avatar" alt="Profile image">
+            {% else %}
+                <div class="profile-avatar profile-placeholder">
+                    {{ profile.user.username|first|upper }}
+                </div>
+            {% endif %}
+
+            <h1>{{ profile.user.username }}</h1>
+
+            <p>MovieSpace Member</p>
+
+            {% if profile.user.is_superuser %}
+                <span class="profile-admin">Admin</span>
+            {% endif %}
+
+            <a href="{% url 'edit_profile' %}" class="profile-edit-btn">
+                Edit Profile
+            </a>
+
+        </div>
+
+        <div class="profile-details">
+
+            <h2>Personal Information</h2>
+
+            <div class="profile-info">
+                <span>Username</span>
+                <p>{{ profile.user.username }}</p>
+            </div>
+
+            <div class="profile-info">
+                <span>Email Address</span>
+                <p>{{ profile.user.email|default:"Not provided" }}</p>
+            </div>
+
+            <div class="profile-info">
+                <span>Phone Number</span>
+                <p>{{ profile.phone|default:"Not provided" }}</p>
+            </div>
+
+            <div class="profile-info">
+                <span>Birth Date</span>
+                <p>{{ profile.birth_date|date:"d M Y"|default:"Not provided" }}</p>
+            </div>
+
+            <div class="profile-info">
+                <span>About Me</span>
+                <p>{{ profile.bio|default:"No bio added yet." }}</p>
+            </div>
+
+            <div class="my-reviews">
+
+                <div class="my-reviews-header">
+                    <h2>My Reviews</h2>
+                    <span>{{ reviews_count }} Review{{ reviews_count|pluralize }}</span>
+                </div>
+
+                {% for review in reviews %}
+
+                    <div class="my-review-card">
+
+                        <div class="my-review-movie">
+
+                            {% if review.movie.featured_image %}
+                                <img src="{{ review.movie.featured_image.url }}"
+                                     alt="{{ review.movie.title }}"
+                                     class="my-review-poster">
+                            {% endif %}
+
+                            <div class="my-review-movie-info">
+
+                                <h3>{{ review.movie.title }}</h3>
+
+                                <span class="my-review-score">
+                                    ★ {{ review.score }}/5
+                                </span>
+
+                                <span class="my-review-date">
+                                    {{ review.created_at|date:"d M Y" }}
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                        <p class="my-review-text">{{ review.text }}</p>
+                        <div class="my-review-actions">
+
+    <a href="{% url 'edit_review' review.id %}"
+       class="review-edit-btn">
+        Edit
+    </a>
+
+    <form method="POST"
+          action="{% url 'delete_review' review.id %}"
+          onsubmit="return confirm('Are you sure you want to delete this review?');">
+
+        {% csrf_token %}
+
+        <button type="submit" class="review-delete-btn">
+            Delete
+        </button>
+
+    </form>
+
+</div>
+
+                    </div>
+
+                {% empty %}
+
+                    <div class="no-reviews">
+                        <h3>No reviews yet</h3>
+                        <p>Your movie reviews will appear here.</p>
+
+                        <a href="{% url 'all_movies' %}">
+                            Explore Movies
+                        </a>
+                    </div>
+
+                {% endfor %}
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

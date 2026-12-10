@@ -1,0 +1,85 @@
+{% extends 'main/base.html' %}
+
+{% block title %}My Favorites | MovieSpace{% endblock %}
+
+{% block content %}
+
+<div class="favorites-container">
+
+    <div class="favorites-header">
+
+        <div>
+            <h1>♥ My Favorites</h1>
+            <p>Your personal collection of favorite movies.</p>
+        </div>
+
+        <span class="favorites-count">
+            {{ favorites_count }} Movie{{ favorites_count|pluralize }}
+        </span>
+
+    </div>
+
+    <div class="favorites-grid">
+
+        {% for movie in movies %}
+
+            <div class="favorite-card">
+
+                {% if movie.featured_image %}
+                    <img src="{{ movie.featured_image.url }}"
+                         alt="{{ movie.title }}"
+                         class="favorite-poster">
+                {% endif %}
+
+                <div class="favorite-content">
+
+                    <h2>{{ movie.title }}</h2>
+
+                    <p>
+                        {{ movie.release_year }} |
+                        {{ movie.get_category_display }}
+                    </p>
+
+                    <span class="favorite-age">
+                        {{ movie.age_rating }}
+                    </span>
+
+                    <form method="POST"
+                          action="{% url 'remove_favorite' movie.id %}"
+                          onsubmit="return confirm('Remove this movie from favorites?');">
+
+                        {% csrf_token %}
+
+                        <button type="submit" class="favorite-remove-btn">
+                            ♥ Remove from Favorites
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        {% empty %}
+
+            <div class="favorites-empty">
+
+                <div class="empty-heart">♡</div>
+
+                <h2>No favorite movies yet</h2>
+
+                <p>Start building your favorite movie collection.</p>
+
+                <a href="{% url 'all_movies' %}">
+                    Explore Movies
+                </a>
+
+            </div>
+
+        {% endfor %}
+
+    </div>
+
+</div>
+
+{% endblock %}

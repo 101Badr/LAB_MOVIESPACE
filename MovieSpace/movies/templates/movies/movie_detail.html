@@ -36,11 +36,10 @@
         <span>{{ movie.release_year }}</span>
         <span>{{ movie.get_category_display }}</span>
         <span>{{ movie.age_rating }}</span>
+        
     </div>
 
-   <h2>Overview</h2>
-
-<p>{{ movie.description }}</p>
+  
 
 {% if user.is_superuser %}
 
@@ -59,6 +58,52 @@
     </div>
 
 {% endif %}
+
+<h2>Overview</h2>
+
+<p>{{ movie.description }}</p>
+
+<div class="movie-favorite-action">
+
+    {% if user.is_authenticated %}
+
+        {% if movie in user.profile.favorite_movies.all %}
+
+            <form method="POST"
+                  action="{% url 'remove_favorite' movie.id %}">
+
+                {% csrf_token %}
+
+                <button type="submit" class="favorite-remove-btn">
+                    ♥ Remove from Favorites
+                </button>
+
+            </form>
+
+        {% else %}
+
+            <form method="POST"
+                  action="{% url 'add_favorite' movie.id %}">
+
+                {% csrf_token %}
+
+                <button type="submit" class="favorite-add-btn">
+                    ♡ Add to Favorites
+                </button>
+
+            </form>
+
+        {% endif %}
+
+    {% else %}
+
+        <a href="{% url 'login' %}" class="favorite-add-btn">
+            Login to Add Favorites
+        </a>
+
+    {% endif %}
+
+</div>
 
         </div>
 

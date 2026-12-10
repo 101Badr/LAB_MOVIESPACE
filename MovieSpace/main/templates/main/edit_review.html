@@ -1,0 +1,69 @@
+{% extends 'main/base.html' %}
+
+{% block title %}Edit Review | MovieSpace{% endblock %}
+
+{% block content %}
+
+<div class="edit-profile-container">
+
+    <div class="edit-profile-card">
+
+        <div class="edit-profile-header">
+            <h1>Edit Review</h1>
+            <p>Update your review for {{ review.movie.title }}</p>
+        </div>
+
+        <div class="my-review-movie">
+
+            {% if review.movie.featured_image %}
+                <img src="{{ review.movie.featured_image.url }}"
+                     alt="{{ review.movie.title }}"
+                     class="my-review-poster">
+            {% endif %}
+
+            <div class="my-review-movie-info">
+                <h3>{{ review.movie.title }}</h3>
+                <span class="my-review-score">
+                    ★ {{ review.score }}/5
+                </span>
+            </div>
+
+        </div>
+
+        <form method="POST" class="edit-review-form">
+
+            {% csrf_token %}
+
+            {{ form.non_field_errors }}
+
+            <div class="edit-profile-field">
+                <label for="{{ form.score.id_for_label }}">Your Rating</label>
+                {{ form.score }}
+                {{ form.score.errors }}
+            </div>
+
+            <div class="edit-profile-field">
+                <label for="{{ form.text.id_for_label }}">Your Review</label>
+                {{ form.text }}
+                {{ form.text.errors }}
+            </div>
+
+            <div class="edit-profile-actions">
+
+                <button type="submit" class="save-profile-btn">
+                    Save Changes
+                </button>
+
+                <a href="{% url 'profile' %}" class="cancel-profile-btn">
+                    Cancel
+                </a>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</div>
+
+{% endblock %}
