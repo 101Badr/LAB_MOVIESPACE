@@ -10,7 +10,7 @@
 
     <h2>All Movies</h2>
 
-    {% if user.is_superuser %}
+    {% if perms.movies.add_movie %}
 
     <a href="{% url 'add_movie' %}" class="btn">
         + Add Movie

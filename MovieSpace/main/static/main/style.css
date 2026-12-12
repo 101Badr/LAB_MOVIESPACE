@@ -2424,6 +2424,33 @@ text-align: center;
     font-weight: 600;
 }
 
+.editor-badge,
+.moderator-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: fit-content;
+    padding: 4px 8px;
+    border-radius: 5px;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    line-height: 1.2;
+    white-space: nowrap;
+}
+
+.editor-badge {
+    color: #60a5fa;
+    background: rgba(59, 130, 246, 0.15);
+    border: 1px solid #3b82f6;
+}
+
+.moderator-badge {
+    color: #34d399;
+    background: rgba(16, 185, 129, 0.15);
+    border: 1px solid #10b981;
+}
+
 
 
 

@@ -27,23 +27,28 @@
             <h2>Biography</h2>
 
             <p>{{ actor.bio }}</p>
-            {% if user.is_superuser %}
+            <div class="form-actions">
 
-    <div class="form-actions">
+    {% if perms.actors.change_actor %}
 
         <a href="{% url 'edit_actor' actor.id %}"
            class="btn">
             Edit Actor
         </a>
 
+    {% endif %}
+
+
+    {% if perms.actors.delete_actor %}
+
         <a href="{% url 'delete_actor' actor.id %}"
            class="btn-danger">
             Delete Actor
         </a>
 
-    </div>
+    {% endif %}
 
-{% endif %}
+</div>
 
         </div>
 

@@ -17,4 +17,10 @@ urlpatterns = [
         views.delete_movie_image,
         name="delete_movie_image"
     ),
+
+    path(
+        "<int:movie_id>/review/<int:review_id>/delete/",
+        views.delete_review,
+        name="delete_review"
+    ),
 ]

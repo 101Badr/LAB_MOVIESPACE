@@ -1,6 +1,6 @@
 from django.shortcuts import render, get_object_or_404, redirect
 from django.views.decorators.http import require_POST
-from .models import Movie, MovieImage
+from .models import Movie, MovieImage, Review
 from django.db.models import Avg, Count
 from django.core.paginator import Paginator
 from .forms import MovieForm, ReviewForm, MovieImageForm
@@ -137,7 +137,7 @@ def movie_detail(request, movie_id):
 @login_required
 def add_movie(request):
 
-    if not request.user.is_superuser:
+    if not request.user.has_perm('movies.add_movie'):
         raise PermissionDenied
 
     if request.method == "POST":
@@ -163,7 +163,7 @@ def add_movie(request):
 @login_required
 def edit_movie(request, movie_id):
 
-    if not request.user.is_superuser:
+    if not request.user.has_perm('movies.change_movie'):
         raise PermissionDenied
 
     movie = get_object_or_404(Movie, id=movie_id)
@@ -174,25 +174,28 @@ def edit_movie(request, movie_id):
 
         if "add_image" in request.POST:
 
-            form = MovieForm(instance=movie)
+            if not request.user.is_superuser:
+                raise PermissionDenied
 
-            gallery_form = MovieImageForm(
+    form = MovieForm(instance=movie)
+
+    gallery_form = MovieImageForm(
                 request.POST,
                 request.FILES
             )
 
-            if gallery_form.is_valid():
+    if gallery_form.is_valid():
 
-                photo = gallery_form.save(commit=False)
+                    photo = gallery_form.save(commit=False)
 
-                photo.movie = movie
+                    photo.movie = movie
 
-                photo.save()
-                messages.success(request, "Gallery image added successfully.")
+                    photo.save()
+                    messages.success(request, "Gallery image added successfully.")
 
-                return redirect("edit_movie", movie_id=movie.id)
+                    return redirect("edit_movie", movie_id=movie.id)
 
-        else:
+    else:
 
             form = MovieForm(
                 request.POST,
@@ -207,9 +210,9 @@ def edit_movie(request, movie_id):
 
                 return redirect("movie_detail", movie_id=movie.id)
 
-    else:
+            else:
 
-        form = MovieForm(instance=movie)
+                form = MovieForm(instance=movie)
 
     context = {
         "form": form,
@@ -226,7 +229,7 @@ def edit_movie(request, movie_id):
 @login_required
 def delete_movie(request, movie_id):
 
-    if not request.user.is_superuser:
+    if not request.user.has_perm('movies.delete_movie'):
         raise PermissionDenied
 
     movie = get_object_or_404(Movie, id=movie_id)
@@ -259,4 +262,26 @@ def delete_movie_image(request, movie_id, image_id):
     messages.success(request, "Gallery image deleted successfully.")
 
     return redirect("edit_movie", movie_id=movie.id)
+
+@login_required
+@require_POST
+def delete_review(request, movie_id, review_id):
+
+    if not request.user.has_perm('movies.delete_review'):
+        raise PermissionDenied
+
+    review = get_object_or_404(
+        Review,
+        id=review_id,
+        movie_id=movie_id
+    )
+
+    review.delete()
+
+    messages.success(
+        request,
+        "Review deleted successfully."
+    )
+
+    return redirect("movie_detail", movie_id=movie_id)
 

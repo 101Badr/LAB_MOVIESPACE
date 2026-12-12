@@ -10,7 +10,7 @@
 
     <h2>All Actors</h2>
 
-    {% if user.is_superuser %}
+    {% if perms.actors.add_actor %}
 
         <a href="{% url 'add_actor' %}" class="btn">
             + Add Actor

@@ -45,7 +45,7 @@ def actor_detail(request, actor_id):
     return render(request, "actors/actor_detail.html", context)
 @login_required
 def add_actor(request):
-    if not request.user.is_superuser:
+    if not request.user.has_perm('actors.add_actor'):
         raise PermissionDenied
 
     if request.method == "POST":
@@ -70,7 +70,7 @@ def add_actor(request):
 
 @login_required
 def edit_actor(request, actor_id):
-    if not request.user.is_superuser:
+    if not request.user.has_perm('actors.change_actor'):
         raise PermissionDenied
 
     actor = get_object_or_404(Actor, id=actor_id)
@@ -102,7 +102,7 @@ def edit_actor(request, actor_id):
 
 @login_required
 def delete_actor(request, actor_id):
-    if not request.user.is_superuser:
+    if not request.user.has_perm('actors.delete_actor'):
         raise PermissionDenied
 
     actor = get_object_or_404(Actor, id=actor_id)

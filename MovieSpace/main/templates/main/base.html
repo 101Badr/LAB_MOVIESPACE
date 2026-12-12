@@ -36,11 +36,22 @@
         <a href="{% url 'profile' %}">Profile</a>
 
         {% if user.is_superuser %}
-            <span class="admin-badge">ADMIN</span>
-        {% else %}
-            <span class="user-badge">USER</span>
-        {% endif %}
 
+    <span class="admin-badge">ADMIN</span>
+
+{% elif perms.movies.change_movie %}
+
+    <span class="editor-badge">EDITOR</span>
+
+{% elif perms.movies.delete_review %}
+
+    <span class="moderator-badge">MODERATOR</span>
+
+{% else %}
+
+    <span class="user-badge">USER</span>
+
+{% endif %}
         <form method="POST" action="{% url 'logout' %}">
             {% csrf_token %}
 
