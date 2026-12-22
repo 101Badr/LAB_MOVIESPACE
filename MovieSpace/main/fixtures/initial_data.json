@@ -1,0 +1,1495 @@
+[
+{
+  "model": "auth.group",
+  "fields": {
+    "name": "Editors",
+    "permissions": [
+      [
+        "add_actor",
+        "actors",
+        "actor"
+      ],
+      [
+        "change_actor",
+        "actors",
+        "actor"
+      ],
+      [
+        "delete_actor",
+        "actors",
+        "actor"
+      ],
+      [
+        "view_actor",
+        "actors",
+        "actor"
+      ],
+      [
+        "add_movie",
+        "movies",
+        "movie"
+      ],
+      [
+        "change_movie",
+        "movies",
+        "movie"
+      ],
+      [
+        "delete_movie",
+        "movies",
+        "movie"
+      ],
+      [
+        "view_movie",
+        "movies",
+        "movie"
+      ]
+    ]
+  }
+},
+{
+  "model": "auth.group",
+  "fields": {
+    "name": "Moderators",
+    "permissions": [
+      [
+        "delete_review",
+        "movies",
+        "review"
+      ]
+    ]
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$vaDdpYO7Z5dZ55mtDJjdb6$1mSBKDiJDrfguJmvXnA4uBbOvKB8fCXzKsMn5Ajsgsk=",
+    "last_login": "2026-12-13T12:59:13.427Z",
+    "is_superuser": true,
+    "username": "badr",
+    "first_name": "",
+    "last_name": "",
+    "email": "badr@example.com",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-12-02T16:45:33.402Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$55kvLXRI2jI8LEvIYhmY3Q$+T0zsEaiWHH2n6XJDCqt+JFbJiNxazkgxkY8EBtRmHY=",
+    "last_login": "2026-12-08T19:14:09.167Z",
+    "is_superuser": true,
+    "username": "ali",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-12-08T16:57:42.067Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$I4tNGwTn6vUv4O2Ell5AHr$Kqu6O5BK8yMNlWEZ+vHKvAmWNZY1/uEo4OvbpN5aY78=",
+    "last_login": "2026-12-10T02:01:09.822Z",
+    "is_superuser": false,
+    "username": "ahmed",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-08T18:14:31.214Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$mTX91BnolijLHZKAvwQevP$Q5wQDJyjqBESiihacg27GB2wTWt2cKhtBJucZ9bEjN0=",
+    "last_login": "2026-12-12T14:53:07.542Z",
+    "is_superuser": false,
+    "username": "khalied",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-08T19:40:53.154Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$SIEPnSZ18FDbfMVgRIbWMU$345oYwFgFkekVCjGZACZHsH4a5qDd6HA33TJXaDYPqE=",
+    "last_login": "2026-12-08T20:28:58.218Z",
+    "is_superuser": false,
+    "username": "abdulmajeed",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-08T19:53:51.640Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$FI0SNTYo7nox4s7yGE2T6c$J9xHEufbvi7E7WPl28kYFJiptrS/vH1YtM6xtthClOo=",
+    "last_login": "2026-12-12T15:33:08.872Z",
+    "is_superuser": false,
+    "username": "editor",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-10T15:35:41Z",
+    "groups": [
+      [
+        "Editors"
+      ]
+    ],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$zY3PEOkyRGwPZEwLhzicqm$uBEPGuWWNoXhlfyvkjObnvdu8X6APkcU0h4xDFyyfps=",
+    "last_login": "2026-12-12T15:20:36.867Z",
+    "is_superuser": false,
+    "username": "moderator",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-10T15:59:35Z",
+    "groups": [
+      [
+        "Moderators"
+      ]
+    ],
+    "user_permissions": []
+  }
+},
+{
+  "model": "main.profile",
+  "pk": 1,
+  "fields": {
+    "user": [
+      "badr"
+    ],
+    "image": "profiles/fjdk2.jpg",
+    "bio": "I love movies and cinema",
+    "phone": "0501234567",
+    "birth_date": "2002-02-20",
+    "favorite_movies": [
+      4,
+      9
+    ]
+  }
+},
+{
+  "model": "main.profile",
+  "pk": 2,
+  "fields": {
+    "user": [
+      "khalied"
+    ],
+    "image": "",
+    "bio": "",
+    "phone": "",
+    "birth_date": null,
+    "favorite_movies": [
+      1,
+      4,
+      5
+    ]
+  }
+},
+{
+  "model": "main.profile",
+  "pk": 3,
+  "fields": {
+    "user": [
+      "ahmed"
+    ],
+    "image": "",
+    "bio": "",
+    "phone": "",
+    "birth_date": null,
+    "favorite_movies": [
+      12
+    ]
+  }
+},
+{
+  "model": "main.profile",
+  "pk": 4,
+  "fields": {
+    "user": [
+      "moderator"
+    ],
+    "image": "",
+    "bio": "",
+    "phone": "",
+    "birth_date": null,
+    "favorite_movies": [
+      2
+    ]
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 1,
+  "fields": {
+    "title": "Inception",
+    "description": "تدور أحداث الفيلم حول دوم كوب، وهو شخص محترف في سرقة الأسرار من عقول الآخرين أثناء أحلامهم. يحصل على فرصة للعودة إلى حياته الطبيعية مقابل تنفيذ مهمة معقدة، وهي زرع فكرة جديدة داخل عقل شخص عن طريق التسلل إلى أحلامه. لكن المهمة تصبح أكثر خطورة عندما تختلط الأحلام بالواقع، ويصعب التمييز بينهما.",
+    "release_year": 2010,
+    "category": "sci_fi",
+    "age_rating": "PG-13",
+    "featured_image": "movies/fsdds.jpg",
+    "trailer_url": "https://www.youtube.com/watch?v=Qwe6qXFTdgc",
+    "cast": [
+      1,
+      2,
+      6,
+      19
+    ]
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 2,
+  "fields": {
+    "title": "Oppenheimer",
+    "description": "يتناول الفيلم حياة العالم الأمريكي روبرت أوبنهايمر، ودوره في قيادة مشروع مانهاتن السري خلال الحرب العالمية الثانية لتطوير أول قنبلة ذرية. كما يستعرض الضغوط العلمية والسياسية والأخلاقية التي واجهها بعد ظهور نتائج هذا الاختراع وتأثيره على العالم",
+    "release_year": 2023,
+    "category": "drama",
+    "age_rating": "18+",
+    "featured_image": "movies/sdsd.jpg",
+    "trailer_url": "https://www.youtube.com/watch?v=bK6ldnjE3Y0",
+    "cast": [
+      2,
+      12,
+      13,
+      18
+    ]
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 3,
+  "fields": {
+    "title": "The Dark Knight Rises",
+    "description": "بعد مرور ثماني سنوات على اختفاء باتمان، تعيش مدينة غوثام فترة من الهدوء، لكن يظهر عدو خطير يُدعى بين ويهدد بتدمير المدينة. يضطر بروس واين إلى العودة من عزلته ومواجهة ماضيه من أجل إنقاذ غوثام وسكانها",
+    "release_year": 2012,
+    "category": "drama",
+    "age_rating": "PG-13",
+    "featured_image": "movies/dfsdfere.jpg",
+    "trailer_url": "https://www.youtube.com/watch?v=z5Humz3ONgk",
+    "cast": [
+      2,
+      6
+    ]
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 4,
+  "fields": {
+    "title": "The Revenant",
+    "description": "تدور أحداث الفيلم في القرن التاسع عشر حول المستكشف هيو غلاس، الذي يتعرض لهجوم دب شرس خلال رحلة استكشافية، ثم يتركه رفاقه وحيدًا في البرية بعد إصابته الخطيرة. يبدأ رحلة قاسية من أجل النجاة والعودة، مدفوعًا برغبته في الانتقام",
+    "release_year": 2015,
+    "category": "drama",
+    "age_rating": "18+",
+    "featured_image": "movies/lfdg.jpg",
+    "trailer_url": "https://www.youtube.com/watch?v=LoebZZ8K5N0",
+    "cast": [
+      1,
+      6,
+      8,
+      9
+    ]
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 5,
+  "fields": {
+    "title": "Dunkirk",
+    "description": "تدور أحداث الفيلم خلال الحرب العالمية الثانية، عندما يجد آلاف الجنود البريطانيين والحلفاء أنفسهم محاصرين على شواطئ مدينة دنكيرك الفرنسية، وسط تهديد قوات العدو. يعرض الفيلم محاولات إنقاذ الجنود عبر البر والبحر والجو، في سباق مع الوقت من أجل النجاة",
+    "release_year": 2017,
+    "category": "action",
+    "age_rating": "PG-13",
+    "featured_image": "movies/efds.jpg",
+    "trailer_url": "https://www.youtube.com/watch?v=T7O7BtBnsG4",
+    "cast": [
+      2,
+      6,
+      10,
+      11
+    ]
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 6,
+  "fields": {
+    "title": "Interstellar",
+    "description": "تدور أحداث الفيلم في مستقبل تواجه فيه الأرض أزمة بيئية تهدد بقاء البشرية، حيث يتم اختيار الطيار السابق كوبر لقيادة مهمة فضائية خطيرة عبر ثقب دودي بحثًا عن كوكب صالح للحياة. وخلال رحلته بين المجرات، يواجه الفريق تحديات تتعلق بالزمن والجاذبية والتضحية، بينما يحاول كوبر إيجاد طريقة للعودة إلى عائلته وإنقاذ مستقبل البشرية",
+    "release_year": 2014,
+    "category": "sci_fi",
+    "age_rating": "PG-13",
+    "featured_image": "movies/gdfd.jpg",
+    "trailer_url": "https://www.youtube.com/watch?v=nyc6RJEEe0U",
+    "cast": [
+      14,
+      15,
+      16,
+      17
+    ]
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 7,
+  "fields": {
+    "title": "The Prestige",
+    "description": "In the late 19th century, two rival magicians become obsessed with creating the ultimate illusion. Their intense competition leads to secrets, sacrifices, and unexpected consequences that change their lives forever.",
+    "release_year": 2006,
+    "category": "drama",
+    "age_rating": "PG-13",
+    "featured_image": "movies/kgfdr.jpg",
+    "trailer_url": "https://www.youtube.com/watch?v=o4gHCmTQDVI",
+    "cast": [
+      20,
+      21,
+      22,
+      23
+    ]
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 8,
+  "fields": {
+    "title": "The Shawshank Redemption",
+    "description": "Andy Dufresne, a banker wrongly convicted of murder, is sentenced to life in prison. Inside Shawshank Prison, he forms a strong friendship with fellow inmate Red. Through hope, patience, and determination, Andy finds a way to survive and change the lives of those around him.",
+    "release_year": 1994,
+    "category": "drama",
+    "age_rating": "18+",
+    "featured_image": "movies/dglgdd.jpg",
+    "trailer_url": "https://www.youtube.com/watch?v=PLl99DlL6b4",
+    "cast": [
+      24,
+      25,
+      26,
+      27
+    ]
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 9,
+  "fields": {
+    "title": "The Matrix",
+    "description": "Thomas Anderson, a computer programmer known as Neo, discovers that the world he lives in is actually a simulated reality controlled by intelligent machines. With the help of a mysterious group of rebels, he begins to uncover the truth and fight for humanity's freedom.",
+    "release_year": 1999,
+    "category": "sci_fi",
+    "age_rating": "18+",
+    "featured_image": "movies/mvxcv.jpg",
+    "trailer_url": "https://www.youtube.com/watch?v=D4eJx-0g3Do",
+    "cast": [
+      28,
+      29,
+      30,
+      31
+    ]
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 10,
+  "fields": {
+    "title": "Gladiator",
+    "description": "Maximus, a respected Roman general, is betrayed by the ambitious Commodus and loses everything he loves. Forced into slavery, he becomes a gladiator and fights his way through the arena, seeking justice and revenge while inspiring the people of Rome.",
+    "release_year": 2000,
+    "category": "action",
+    "age_rating": "18+",
+    "featured_image": "movies/kygdl.jpg",
+    "trailer_url": "https://www.youtube.com/watch?v=P5ieIbInFpg",
+    "cast": [
+      32,
+      33,
+      34,
+      35
+    ]
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 11,
+  "fields": {
+    "title": "The Martian",
+    "description": "During a mission to Mars, astronaut Mark Watney is presumed dead and accidentally left behind by his crew. Alone on the planet, he must use his scientific knowledge, creativity, and determination to survive while NASA works on a dangerous rescue mission.",
+    "release_year": 2015,
+    "category": "sci_fi",
+    "age_rating": "PG-13",
+    "featured_image": "movies/dsfdsvl.jpg",
+    "trailer_url": "https://www.youtube.com/watch?v=ej3ioOneTy8",
+    "cast": [
+      16,
+      17,
+      36,
+      37
+    ]
+  }
+},
+{
+  "model": "movies.movie",
+  "pk": 12,
+  "fields": {
+    "title": "The Wolf of Wall Street",
+    "description": "Jordan Belfort is a young stockbroker who builds a wealthy and extravagant lifestyle through aggressive sales tactics and financial corruption. As his success grows, so do his greed and reckless behavior, eventually attracting the attention of federal investigators.",
+    "release_year": 2013,
+    "category": "drama",
+    "age_rating": "18+",
+    "featured_image": "movies/frtre.jpg",
+    "trailer_url": "https://www.youtube.com/watch?v=iszwuX1AK6A",
+    "cast": [
+      1,
+      14,
+      38,
+      39
+    ]
+  }
+},
+{
+  "model": "movies.review",
+  "pk": 1,
+  "fields": {
+    "movie": 2,
+    "user": null,
+    "text": "An outstanding movie with excellent acting, beautiful cinematography, and a powerful story. Cillian Murphy delivered an unforgettable performance.",
+    "score": 5,
+    "created_at": "2026-12-05T17:32:38.157Z"
+  }
+},
+{
+  "model": "movies.review",
+  "pk": 2,
+  "fields": {
+    "movie": 1,
+    "user": null,
+    "text": "A fascinating movie with a creative story, amazing visual effects, and great acting. The ending makes you think long after the movie finishes.",
+    "score": 4,
+    "created_at": "2026-12-05T17:33:36.304Z"
+  }
+},
+{
+  "model": "movies.review",
+  "pk": 6,
+  "fields": {
+    "movie": 5,
+    "user": null,
+    "text": "An intense and unforgettable war movie. The realistic sound effects, incredible cinematography, and suspenseful storytelling make every moment feel powerful. A brilliant film that keeps you on the edge of your seat from beginning to end.",
+    "score": 3,
+    "created_at": "2026-12-05T20:31:09.113Z"
+  }
+},
+{
+  "model": "movies.review",
+  "pk": 7,
+  "fields": {
+    "movie": 3,
+    "user": null,
+    "text": "The movie has some impressive action scenes and a dark atmosphere, but the story feels too long and slow at times. Some characters could have been developed better, and the overall experience was just average. It was entertaining in parts, but not as good as I expected.",
+    "score": 2,
+    "created_at": "2026-12-05T20:33:16.499Z"
+  }
+},
+{
+  "model": "movies.review",
+  "pk": 8,
+  "fields": {
+    "movie": 6,
+    "user": null,
+    "text": "An incredible science fiction masterpiece. The cinematography, emotional storytelling, and Hans Zimmer's soundtrack create an unforgettable experience. The film explores time, space, and family in a powerful way. Every scene feels meaningful, making it one of the most memorable movies ever made.",
+    "score": 4,
+    "created_at": "2026-12-06T16:01:59.892Z"
+  }
+},
+{
+  "model": "movies.review",
+  "pk": 9,
+  "fields": {
+    "movie": 6,
+    "user": null,
+    "text": "فلم جميل يستحق التجربة",
+    "score": 5,
+    "created_at": "2026-12-06T16:15:17.126Z"
+  }
+},
+{
+  "model": "movies.review",
+  "pk": 10,
+  "fields": {
+    "movie": 2,
+    "user": null,
+    "text": "فلم بطل ابداع",
+    "score": 4,
+    "created_at": "2026-12-06T16:16:11.181Z"
+  }
+},
+{
+  "model": "movies.review",
+  "pk": 11,
+  "fields": {
+    "movie": 5,
+    "user": null,
+    "text": "يستحق المشاهدة",
+    "score": 4,
+    "created_at": "2026-12-06T16:16:56.933Z"
+  }
+},
+{
+  "model": "movies.review",
+  "pk": 12,
+  "fields": {
+    "movie": 3,
+    "user": null,
+    "text": "سيئ",
+    "score": 1,
+    "created_at": "2026-12-06T16:17:21.407Z"
+  }
+},
+{
+  "model": "movies.review",
+  "pk": 13,
+  "fields": {
+    "movie": 5,
+    "user": null,
+    "text": "The movie was not as enjoyable as I expected. The story felt slow at times, and some scenes could have been better. Overall, it was an average experience.",
+    "score": 2,
+    "created_at": "2026-12-06T20:51:31.050Z"
+  }
+},
+{
+  "model": "movies.review",
+  "pk": 14,
+  "fields": {
+    "movie": 2,
+    "user": null,
+    "text": "I had higher expectations for this movie. Although it had a few interesting moments, the overall story and pacing did not keep me engaged. It could have been much better.",
+    "score": 2,
+    "created_at": "2026-12-06T20:51:52.174Z"
+  }
+},
+{
+  "model": "movies.review",
+  "pk": 15,
+  "fields": {
+    "movie": 5,
+    "user": null,
+    "text": "The movie had some great moments and an interesting concept. However, a few parts felt unnecessary, and the overall experience was good but not unforgettable.",
+    "score": 3,
+    "created_at": "2026-12-06T21:08:44.500Z"
+  }
+},
+{
+  "model": "movies.review",
+  "pk": 16,
+  "fields": {
+    "movie": 6,
+    "user": null,
+    "text": "I enjoyed watching this movie, especially its visuals and performances. Still, some elements could have been developed better. It was a decent experience overall.",
+    "score": 4,
+    "created_at": "2026-12-06T21:09:24.155Z"
+  }
+},
+{
+  "model": "movies.review",
+  "pk": 17,
+  "fields": {
+    "movie": 7,
+    "user": null,
+    "text": "Good movie, but some parts were a little confusing",
+    "score": 3,
+    "created_at": "2026-12-07T16:33:40.865Z"
+  }
+},
+{
+  "model": "movies.review",
+  "pk": 18,
+  "fields": {
+    "movie": 7,
+    "user": null,
+    "text": "A very entertaining movie with an interesting atmosphere.",
+    "score": 4,
+    "created_at": "2026-12-07T16:33:58.262Z"
+  }
+},
+{
+  "model": "movies.review",
+  "pk": 19,
+  "fields": {
+    "movie": 4,
+    "user": [
+      "ahmed"
+    ],
+    "text": "رائع",
+    "score": 4,
+    "created_at": "2026-12-08T18:15:19.091Z"
+  }
+},
+{
+  "model": "movies.review",
+  "pk": 20,
+  "fields": {
+    "movie": 11,
+    "user": [
+      "ahmed"
+    ],
+    "text": "انصح بالمشاهدة",
+    "score": 3,
+    "created_at": "2026-12-08T19:15:33.643Z"
+  }
+},
+{
+  "model": "movies.review",
+  "pk": 21,
+  "fields": {
+    "movie": 4,
+    "user": [
+      "khalied"
+    ],
+    "text": "رهيب",
+    "score": 5,
+    "created_at": "2026-12-08T19:41:55.855Z"
+  }
+},
+{
+  "model": "movies.review",
+  "pk": 22,
+  "fields": {
+    "movie": 5,
+    "user": [
+      "khalied"
+    ],
+    "text": "من افضل الأفلام",
+    "score": 5,
+    "created_at": "2026-12-08T19:43:04.750Z"
+  }
+},
+{
+  "model": "movies.review",
+  "pk": 23,
+  "fields": {
+    "movie": 2,
+    "user": [
+      "khalied"
+    ],
+    "text": "مميز",
+    "score": 5,
+    "created_at": "2026-12-08T19:43:43.768Z"
+  }
+},
+{
+  "model": "movies.review",
+  "pk": 24,
+  "fields": {
+    "movie": 11,
+    "user": [
+      "khalied"
+    ],
+    "text": "سيئ",
+    "score": 1,
+    "created_at": "2026-12-08T19:44:18.599Z"
+  }
+},
+{
+  "model": "movies.review",
+  "pk": 25,
+  "fields": {
+    "movie": 2,
+    "user": [
+      "ahmed"
+    ],
+    "text": "ممل لي المشاهد",
+    "score": 2,
+    "created_at": "2026-12-08T19:46:25.074Z"
+  }
+},
+{
+  "model": "movies.review",
+  "pk": 26,
+  "fields": {
+    "movie": 5,
+    "user": [
+      "ahmed"
+    ],
+    "text": "الترجمه لاتعمل",
+    "score": 3,
+    "created_at": "2026-12-08T19:49:32.126Z"
+  }
+},
+{
+  "model": "movies.review",
+  "pk": 27,
+  "fields": {
+    "movie": 2,
+    "user": [
+      "abdulmajeed"
+    ],
+    "text": "رهيب",
+    "score": 5,
+    "created_at": "2026-12-08T19:56:13.151Z"
+  }
+},
+{
+  "model": "movies.review",
+  "pk": 28,
+  "fields": {
+    "movie": 5,
+    "user": [
+      "abdulmajeed"
+    ],
+    "text": "يستحق وقتك",
+    "score": 4,
+    "created_at": "2026-12-08T19:56:37.506Z"
+  }
+},
+{
+  "model": "movies.review",
+  "pk": 29,
+  "fields": {
+    "movie": 4,
+    "user": [
+      "abdulmajeed"
+    ],
+    "text": "رائع",
+    "score": 5,
+    "created_at": "2026-12-08T19:58:35.056Z"
+  }
+},
+{
+  "model": "movies.review",
+  "pk": 30,
+  "fields": {
+    "movie": 11,
+    "user": [
+      "abdulmajeed"
+    ],
+    "text": "مميز",
+    "score": 3,
+    "created_at": "2026-12-08T19:59:15.035Z"
+  }
+},
+{
+  "model": "movies.review",
+  "pk": 31,
+  "fields": {
+    "movie": 5,
+    "user": [
+      "badr"
+    ],
+    "text": "good",
+    "score": 3,
+    "created_at": "2026-12-10T01:13:32.189Z"
+  }
+},
+{
+  "model": "movies.movieimage",
+  "pk": 1,
+  "fields": {
+    "movie": 2,
+    "image": "movies/gallery/sfsdf.jpg"
+  }
+},
+{
+  "model": "movies.movieimage",
+  "pk": 2,
+  "fields": {
+    "movie": 2,
+    "image": "movies/gallery/seldp.jpg"
+  }
+},
+{
+  "model": "movies.movieimage",
+  "pk": 3,
+  "fields": {
+    "movie": 2,
+    "image": "movies/gallery/sdkre.jpg"
+  }
+},
+{
+  "model": "movies.movieimage",
+  "pk": 4,
+  "fields": {
+    "movie": 1,
+    "image": "movies/gallery/lgftle.jpg"
+  }
+},
+{
+  "model": "movies.movieimage",
+  "pk": 6,
+  "fields": {
+    "movie": 1,
+    "image": "movies/gallery/fljyltt.jpg"
+  }
+},
+{
+  "model": "movies.movieimage",
+  "pk": 7,
+  "fields": {
+    "movie": 1,
+    "image": "movies/gallery/czxcx_QrPEX1h.jpg"
+  }
+},
+{
+  "model": "movies.movieimage",
+  "pk": 8,
+  "fields": {
+    "movie": 3,
+    "image": "movies/gallery/yrtr.jpg"
+  }
+},
+{
+  "model": "movies.movieimage",
+  "pk": 9,
+  "fields": {
+    "movie": 3,
+    "image": "movies/gallery/ykrt.jpg"
+  }
+},
+{
+  "model": "movies.movieimage",
+  "pk": 10,
+  "fields": {
+    "movie": 3,
+    "image": "movies/gallery/ytr6.jpg"
+  }
+},
+{
+  "model": "movies.movieimage",
+  "pk": 11,
+  "fields": {
+    "movie": 4,
+    "image": "movies/gallery/hjrlt4.jpg"
+  }
+},
+{
+  "model": "movies.movieimage",
+  "pk": 12,
+  "fields": {
+    "movie": 4,
+    "image": "movies/gallery/gfnry.jpg"
+  }
+},
+{
+  "model": "movies.movieimage",
+  "pk": 13,
+  "fields": {
+    "movie": 4,
+    "image": "movies/gallery/ldsr.jpg"
+  }
+},
+{
+  "model": "movies.movieimage",
+  "pk": 14,
+  "fields": {
+    "movie": 5,
+    "image": "movies/gallery/ytrl.jpg"
+  }
+},
+{
+  "model": "movies.movieimage",
+  "pk": 15,
+  "fields": {
+    "movie": 5,
+    "image": "movies/gallery/rklr.jpg"
+  }
+},
+{
+  "model": "movies.movieimage",
+  "pk": 16,
+  "fields": {
+    "movie": 5,
+    "image": "movies/gallery/dfssd.jpg"
+  }
+},
+{
+  "model": "movies.movieimage",
+  "pk": 17,
+  "fields": {
+    "movie": 6,
+    "image": "movies/gallery/fDJKyDYqcDMn2vAzTpe6gK.jpg"
+  }
+},
+{
+  "model": "movies.movieimage",
+  "pk": 18,
+  "fields": {
+    "movie": 6,
+    "image": "movies/gallery/mQXdkKWctDqsAwadBnhzPR.jpg"
+  }
+},
+{
+  "model": "movies.movieimage",
+  "pk": 19,
+  "fields": {
+    "movie": 6,
+    "image": "movies/gallery/gdff._V1_.jpg"
+  }
+},
+{
+  "model": "movies.movieimage",
+  "pk": 20,
+  "fields": {
+    "movie": 7,
+    "image": "movies/gallery/gdslla.jpg"
+  }
+},
+{
+  "model": "movies.movieimage",
+  "pk": 21,
+  "fields": {
+    "movie": 7,
+    "image": "movies/gallery/lgds.jpg"
+  }
+},
+{
+  "model": "movies.movieimage",
+  "pk": 22,
+  "fields": {
+    "movie": 7,
+    "image": "movies/gallery/hnhj.jpg"
+  }
+},
+{
+  "model": "movies.movieimage",
+  "pk": 23,
+  "fields": {
+    "movie": 7,
+    "image": "movies/gallery/ykuy.jpg"
+  }
+},
+{
+  "model": "movies.movieimage",
+  "pk": 24,
+  "fields": {
+    "movie": 12,
+    "image": "movies/gallery/i1k5l3QcJYUPkHi3CtrK7iRIE4V.webp"
+  }
+},
+{
+  "model": "movies.movieimage",
+  "pk": 25,
+  "fields": {
+    "movie": 12,
+    "image": "movies/gallery/4J6180LLE5y3k8s3BpZeNJI1uvG.webp"
+  }
+},
+{
+  "model": "movies.movieimage",
+  "pk": 26,
+  "fields": {
+    "movie": 12,
+    "image": "movies/gallery/o3Cg114mFhh6dV5QCG2TI5z5A6L.webp"
+  }
+},
+{
+  "model": "movies.movieimage",
+  "pk": 27,
+  "fields": {
+    "movie": 12,
+    "image": "movies/gallery/yFQacHg8Ay8B3UG3rSYFhmcA4h5.webp"
+  }
+},
+{
+  "model": "movies.movieimage",
+  "pk": 28,
+  "fields": {
+    "movie": 11,
+    "image": "movies/gallery/i4Q8cSh782JxAwzHpEHFXtE6afP.webp"
+  }
+},
+{
+  "model": "movies.movieimage",
+  "pk": 29,
+  "fields": {
+    "movie": 11,
+    "image": "movies/gallery/2Ms4EBSzqy413hjTGwtrHTgBWiJ.webp"
+  }
+},
+{
+  "model": "movies.movieimage",
+  "pk": 30,
+  "fields": {
+    "movie": 11,
+    "image": "movies/gallery/79s02GrDGZcdrinqvi8SlYqzV50.webp"
+  }
+},
+{
+  "model": "movies.movieimage",
+  "pk": 31,
+  "fields": {
+    "movie": 11,
+    "image": "movies/gallery/mP099tteey5uJrEbbvmqwevaqp1.webp"
+  }
+},
+{
+  "model": "movies.movieimage",
+  "pk": 32,
+  "fields": {
+    "movie": 10,
+    "image": "movies/gallery/hND7xAaxxBgaIspp9iMsaEXOSTz.webp"
+  }
+},
+{
+  "model": "movies.movieimage",
+  "pk": 33,
+  "fields": {
+    "movie": 10,
+    "image": "movies/gallery/qC2J4aSe6NziW3s6fQNqse7RFf7.webp"
+  }
+},
+{
+  "model": "movies.movieimage",
+  "pk": 34,
+  "fields": {
+    "movie": 10,
+    "image": "movies/gallery/y2x0CdXCQy5zdw2b9pgqT5i7M76.webp"
+  }
+},
+{
+  "model": "movies.movieimage",
+  "pk": 35,
+  "fields": {
+    "movie": 10,
+    "image": "movies/gallery/5CaiOjxNWerBVJeKLnd2ngAH8Xi.webp"
+  }
+},
+{
+  "model": "movies.movieimage",
+  "pk": 36,
+  "fields": {
+    "movie": 9,
+    "image": "movies/gallery/lrtSb1skJayPydZk0OSMAKjBOVe.webp"
+  }
+},
+{
+  "model": "movies.movieimage",
+  "pk": 38,
+  "fields": {
+    "movie": 9,
+    "image": "movies/gallery/8K9qHeM6G6QjQN0C5XKFGvK5lzM_DG4S4wW.webp"
+  }
+},
+{
+  "model": "movies.movieimage",
+  "pk": 39,
+  "fields": {
+    "movie": 9,
+    "image": "movies/gallery/m8jVrOxO0ZpGXRgauzfqSGoJGc0.webp"
+  }
+},
+{
+  "model": "movies.movieimage",
+  "pk": 40,
+  "fields": {
+    "movie": 9,
+    "image": "movies/gallery/zaPzgyxua4ieJUKYR1WSX6f5VMQ.webp"
+  }
+},
+{
+  "model": "movies.movieimage",
+  "pk": 41,
+  "fields": {
+    "movie": 8,
+    "image": "movies/gallery/3062.webp"
+  }
+},
+{
+  "model": "movies.movieimage",
+  "pk": 42,
+  "fields": {
+    "movie": 8,
+    "image": "movies/gallery/the-shawshank-redemption.avif"
+  }
+},
+{
+  "model": "movies.movieimage",
+  "pk": 43,
+  "fields": {
+    "movie": 8,
+    "image": "movies/gallery/0916_shawshank.jpg"
+  }
+},
+{
+  "model": "movies.movieimage",
+  "pk": 44,
+  "fields": {
+    "movie": 8,
+    "image": "movies/gallery/the-shawshank-redemption-ss3.jpg"
+  }
+},
+{
+  "model": "actors.actor",
+  "pk": 1,
+  "fields": {
+    "name": "Leonardo DiCaprio",
+    "bio": "Leonardo DiCaprio is an American actor and film producer known for his roles in Titanic, Inception, The Revenant, and The Wolf of Wall Street. He won an Academy Award for Best Actor in 2016.",
+    "avatar": "actors/cx.jpg"
+  }
+},
+{
+  "model": "actors.actor",
+  "pk": 2,
+  "fields": {
+    "name": "Cillian Murphy",
+    "bio": "Cillian Murphy is an Irish actor known for his roles in Peaky Blinders, Oppenheimer, Inception, and The Dark Knight trilogy. He won the Academy Award for Best Actor in 2024 for his performance in Oppenheimer.",
+    "avatar": "actors/jzps.jpg"
+  }
+},
+{
+  "model": "actors.actor",
+  "pk": 3,
+  "fields": {
+    "name": "Michael Scofield",
+    "bio": "Wentworth Miller is an American actor and screenwriter best known for his role as Michael Scofield in Prison Break. He also appeared in The Flash and Legends of Tomorrow.",
+    "avatar": "actors/ldfkr.jpg"
+  }
+},
+{
+  "model": "actors.actor",
+  "pk": 4,
+  "fields": {
+    "name": "Harold Perrineau",
+    "bio": "Harold Perrineau is an American actor known for his roles in From, Lost, and The Matrix film series. He plays Boyd Stevens, the sheriff of a mysterious town in From.",
+    "avatar": "actors/fgfddp.jpg"
+  }
+},
+{
+  "model": "actors.actor",
+  "pk": 5,
+  "fields": {
+    "name": "Eion Bailey",
+    "bio": "Eion Bailey is an American actor known for his roles in From, Band of Brothers, and Once Upon a Time. He plays Jim Matthews, a father trying to protect his family and find a way out of the mysterious town.",
+    "avatar": "actors/nvcxf.jpg"
+  }
+},
+{
+  "model": "actors.actor",
+  "pk": 6,
+  "fields": {
+    "name": "Tom Hardy",
+    "bio": "Tom Hardy is a British actor known for his performances in Inception, Venom, The Dark Knight Rises, and Mad Max: Fury Road.",
+    "avatar": "actors/sfseee.jpg"
+  }
+},
+{
+  "model": "actors.actor",
+  "pk": 8,
+  "fields": {
+    "name": "Domhnall Gleeson",
+    "bio": "Domhnall Gleeson is an Irish actor known for his roles in The Revenant, Ex\r\nMachina, About Time, and the Star Wars sequel trilogy.",
+    "avatar": "actors/sdfsd.jpg"
+  }
+},
+{
+  "model": "actors.actor",
+  "pk": 9,
+  "fields": {
+    "name": "Will Poulter",
+    "bio": "Will Poulter is a British actor known for his performances in The Revenant, We're the Millers, The Maze Runner, and Guardians of the Galaxy Vol. 3.",
+    "avatar": "actors/sdfkvc.jpg"
+  }
+},
+{
+  "model": "actors.actor",
+  "pk": 10,
+  "fields": {
+    "name": "Mark Rylance",
+    "bio": "Mark Rylance is an English actor known for his work in Bridge of Spies, Dunkirk, The BFG, and his award-winning stage performances.",
+    "avatar": "actors/sad8.jpg"
+  }
+},
+{
+  "model": "actors.actor",
+  "pk": 11,
+  "fields": {
+    "name": "Kenneth Branagh",
+    "bio": "Kenneth Branagh is a British actor and filmmaker known for his roles in Dunkirk, Harry Potter and the Chamber of Secrets, and Murder on the Orient Express.",
+    "avatar": "actors/dlasev.jpg"
+  }
+},
+{
+  "model": "actors.actor",
+  "pk": 12,
+  "fields": {
+    "name": "Robert Downey Jr",
+    "bio": "Robert Downey Jr. is an American actor and producer known for his roles in Iron Man, Sherlock Holmes, and Oppenheimer. He received critical acclaim for his performance as Lewis Strauss in Oppenheimer.",
+    "avatar": "actors/bvcf.jpg"
+  }
+},
+{
+  "model": "actors.actor",
+  "pk": 13,
+  "fields": {
+    "name": "Emily Blunt",
+    "bio": "Emily Blunt is a British actress known for her performances in The Devil Wears Prada, A Quiet Place, Edge of Tomorrow, and Oppenheimer. In Oppenheimer, she portrays Katherine Oppenheimer, the wife of J. Robert Oppenheimer.",
+    "avatar": "actors/fsdl.jpg"
+  }
+},
+{
+  "model": "actors.actor",
+  "pk": 14,
+  "fields": {
+    "name": "Matthew McConaughey",
+    "bio": "Matthew McConaughey is an American actor and producer known for his versatile performances in films and television. He gained recognition through romantic comedies before taking on more dramatic roles. He won the Academy Award for Best Actor for his performance in Dallas Buyers Club. He is also known for Interstellar, The Wolf of Wall Street, and True Detective.",
+    "avatar": "actors/cvxcp.jpg"
+  }
+},
+{
+  "model": "actors.actor",
+  "pk": 15,
+  "fields": {
+    "name": "Anne Hathaway",
+    "bio": "Anne Hathaway is an American actress known for her performances in films across different genres. She became widely recognized for The Princess Diaries and later starred in successful movies such as The Devil Wears Prada, Les Misérables, and Interstellar. She won the Academy Award for Best Supporting Actress for her role in Les Misérables.",
+    "avatar": "actors/vdlv.jpg"
+  }
+},
+{
+  "model": "actors.actor",
+  "pk": 16,
+  "fields": {
+    "name": "Matt Damon",
+    "bio": "Matt Damon is an American actor, screenwriter, and producer known for his roles in action, drama, and thriller films. He gained international recognition with Good Will Hunting, which earned him an Academy Award for Best Original Screenplay. His notable films include The Bourne series, The Martian, Saving Private Ryan, and Interstellar.",
+    "avatar": "actors/fghkg.jpg"
+  }
+},
+{
+  "model": "actors.actor",
+  "pk": 17,
+  "fields": {
+    "name": "Jessica Chastain",
+    "bio": "Jessica Chastain is an American actress and producer known for her powerful performances in films and television. She gained recognition for her roles in The Help, Zero Dark Thirty, and Interstellar. She won the Academy Award for Best Actress for her performance in The Eyes of Tammy Faye. She is also known for her versatility and work in dramatic films.",
+    "avatar": "actors/hghkt.jpg"
+  }
+},
+{
+  "model": "actors.actor",
+  "pk": 18,
+  "fields": {
+    "name": "Florence Pugh",
+    "bio": "Florence Pugh is a British actress known for her performances in films across different genres. She gained recognition for her roles in Lady Macbeth, Midsommar, and Little Women. She received an Academy Award nomination for Best Supporting Actress for her performance in Little Women. She also starred as Jean Tatlock in Christopher Nolan's Oppenheimer.",
+    "avatar": "actors/mrlyfg.jpg"
+  }
+},
+{
+  "model": "actors.actor",
+  "pk": 19,
+  "fields": {
+    "name": "Joseph Gordon-Levitt",
+    "bio": "Joseph Gordon-Levitt is an American actor and filmmaker known for his versatile performances in film and television. He began his acting career at a young age and gained recognition for his roles in 500 Days of Summer, The Dark Knight Rises, and Inception. In Inception, he played Arthur, a skilled member of Dom Cobb's team.",
+    "avatar": "actors/mhgflm.jpg"
+  }
+},
+{
+  "model": "actors.actor",
+  "pk": 20,
+  "fields": {
+    "name": "Hugh Jackman",
+    "bio": "Hugh Jackman is an Australian actor, singer, and producer known for his versatility and outstanding performances in film, television, and theater. He gained worldwide recognition for playing Wolverine in the X-Men film series. He has also starred in popular movies such as The Greatest Showman, Les Misérables, and The Prestige. Jackman is admired for his talent, charisma, and ability to perform a wide range of roles.",
+    "avatar": "actors/clbff.jpg"
+  }
+},
+{
+  "model": "actors.actor",
+  "pk": 21,
+  "fields": {
+    "name": "Christian Bale",
+    "bio": "Christian Bale is a British actor widely recognized for his dedication to acting and his ability to transform himself for different roles. He gained international fame for portraying Batman in Christopher Nolan's The Dark Knight trilogy. His other notable films include The Fighter, American Psycho, Ford v Ferrari, and The Prestige. Bale is considered one of the most talented actors of his generation.",
+    "avatar": "actors/jhhgl.jpg"
+  }
+},
+{
+  "model": "actors.actor",
+  "pk": 22,
+  "fields": {
+    "name": "Michael Caine",
+    "bio": "Michael Caine is an English actor known for his long and successful career in cinema. He has appeared in numerous acclaimed films, including The Dark Knight trilogy, Inception, Interstellar, and The Prestige. Caine is famous for his distinctive voice, memorable performances, and ability to portray a wide variety of characters. He is regarded as one of the most respected actors in British cinema.",
+    "avatar": "actors/yhT.jpg"
+  }
+},
+{
+  "model": "actors.actor",
+  "pk": 23,
+  "fields": {
+    "name": "Scarlett Johansson",
+    "bio": "Scarlett Johansson is an American actress known for her impressive performances in both independent films and major Hollywood productions. She became internationally famous for playing Black Widow in the Marvel Cinematic Universe. Her notable movies include Lost in Translation, Marriage Story, Lucy, and The Prestige. Johansson is recognized for her versatility, strong screen presence, and successful acting career.",
+    "avatar": "actors/hflgfrws.jpg"
+  }
+},
+{
+  "model": "actors.actor",
+  "pk": 24,
+  "fields": {
+    "name": "Tim Robbins",
+    "bio": "Tim Robbins is an American actor, director, and producer. He is known for his powerful performances in dramatic films and his ability to portray complex characters. He gained worldwide recognition for his role in The Shawshank Redemption.",
+    "avatar": "actors/fdsfs.jpg"
+  }
+},
+{
+  "model": "actors.actor",
+  "pk": 25,
+  "fields": {
+    "name": "Morgan Freeman",
+    "bio": "Morgan Freeman is an acclaimed American actor and narrator known for his deep voice and remarkable performances. He has appeared in many successful films and is widely respected for his contribution to cinema.",
+    "avatar": "actors/fgfds.jpg"
+  }
+},
+{
+  "model": "actors.actor",
+  "pk": 26,
+  "fields": {
+    "name": "Bob Gunton",
+    "bio": "Bob Gunton is an American actor known for portraying authoritative and complex characters in film and television. He is widely recognized for his role as Warden Norton in The Shawshank Redemption.",
+    "avatar": "actors/ScasU.jpg"
+  }
+},
+{
+  "model": "actors.actor",
+  "pk": 27,
+  "fields": {
+    "name": "William Sadler",
+    "bio": "William Sadler is an American actor known for his work in film and television. He has appeared in several popular productions and is recognized for his memorable supporting performances.",
+    "avatar": "actors/gdlds.jpg"
+  }
+},
+{
+  "model": "actors.actor",
+  "pk": 28,
+  "fields": {
+    "name": "Keanu Reeves",
+    "bio": "Keanu Reeves is a Canadian actor known for his performances in action and science-fiction films. He became internationally famous for playing Neo in The Matrix series and has built a successful career in Hollywood.",
+    "avatar": "actors/mgflh.jpg"
+  }
+},
+{
+  "model": "actors.actor",
+  "pk": 29,
+  "fields": {
+    "name": "Laurence Fishburne",
+    "bio": "Laurence Fishburne is an American actor, producer, and director. He is known for his powerful screen presence and memorable roles in films and television, especially his performance as Morpheus in The Matrix.",
+    "avatar": "actors/gdsg.jpg"
+  }
+},
+{
+  "model": "actors.actor",
+  "pk": 30,
+  "fields": {
+    "name": "Carrie-Anne Moss",
+    "bio": "Carrie-Anne Moss is a Canadian actress best known for playing Trinity in The Matrix trilogy. She has appeared in numerous films and television series and is recognized for her strong action performances.",
+    "avatar": "actors/fdgl.jpg"
+  }
+},
+{
+  "model": "actors.actor",
+  "pk": 31,
+  "fields": {
+    "name": "Hugo Weaving",
+    "bio": "Hugo Weaving is an Australian actor known for his performances in science-fiction and fantasy films. He gained worldwide recognition for playing Agent Smith in The Matrix and has appeared in many successful productions.",
+    "avatar": "actors/gdfglk.jpg"
+  }
+},
+{
+  "model": "actors.actor",
+  "pk": 32,
+  "fields": {
+    "name": "Russell Crowe",
+    "bio": "Russell Crowe is a New Zealand-born actor known for his powerful performances in historical dramas and action films. He received international recognition for his role as Maximus in Gladiator.",
+    "avatar": "actors/knlkk.jpg"
+  }
+},
+{
+  "model": "actors.actor",
+  "pk": 33,
+  "fields": {
+    "name": "Joaquin Phoenix",
+    "bio": "Joaquin Phoenix is an American actor known for his versatile performances and ability to portray complex characters. He has received major awards and recognition for his work in dramatic films.",
+    "avatar": "actors/GFhgjn.jpg"
+  }
+},
+{
+  "model": "actors.actor",
+  "pk": 34,
+  "fields": {
+    "name": "Connie Nielsen",
+    "bio": "Connie Nielsen is a Danish actress known for her performances in international films and television productions. She gained recognition for her role as Lucilla in Gladiator.",
+    "avatar": "actors/hgfhgf.jpg"
+  }
+},
+{
+  "model": "actors.actor",
+  "pk": 35,
+  "fields": {
+    "name": "Oliver Reed",
+    "bio": "Oliver Reed was an English actor remembered for his powerful screen presence and memorable performances. He appeared in many historical and dramatic films, including Gladiator.",
+    "avatar": "actors/fsdf.jpg"
+  }
+},
+{
+  "model": "actors.actor",
+  "pk": 36,
+  "fields": {
+    "name": "Jeff Daniels",
+    "bio": "Jeff Daniels is an American actor known for his work in film, television, and theatre. He has played a wide range of characters and is recognized for his performances in both drama and comedy.",
+    "avatar": "actors/irjtreZ.jpg"
+  }
+},
+{
+  "model": "actors.actor",
+  "pk": 37,
+  "fields": {
+    "name": "Chiwetel Ejiofor",
+    "bio": "Chiwetel Ejiofor is a British actor and filmmaker known for his outstanding performances in dramatic and science-fiction films. He has received international recognition for his work in cinema.",
+    "avatar": "actors/fdsA.jpg"
+  }
+},
+{
+  "model": "actors.actor",
+  "pk": 38,
+  "fields": {
+    "name": "Jonah Hill",
+    "bio": "Jonah Hill is an American actor, comedian, and filmmaker known for his performances in comedy and drama. He has appeared in several successful films and is recognized for his versatility.",
+    "avatar": "actors/images.jpg"
+  }
+},
+{
+  "model": "actors.actor",
+  "pk": 39,
+  "fields": {
+    "name": "Margot Robbie",
+    "bio": "Margot Robbie is an Australian actress and producer known for her versatile performances in major Hollywood films. She has gained international recognition for her work in drama, comedy, and action productions.",
+    "avatar": "actors/xck_EvSRxIA.jpg"
+  }
+}
+]
