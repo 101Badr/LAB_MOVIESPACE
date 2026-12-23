@@ -1,0 +1,349 @@
+[
+{
+    "model": "actors.actor",
+    "pk": 1,
+    "fields": {
+        "name": "Leonardo DiCaprio",
+        "bio": "Leonardo DiCaprio is an American actor and film producer known for his roles in Titanic, Inception, The Revenant, and The Wolf of Wall Street. He won an Academy Award for Best Actor in 2016.",
+        "avatar": "actors/cx.jpg"
+    }
+},
+{
+    "model": "actors.actor",
+    "pk": 2,
+    "fields": {
+        "name": "Cillian Murphy",
+        "bio": "Cillian Murphy is an Irish actor known for his roles in Peaky Blinders, Oppenheimer, Inception, and The Dark Knight trilogy. He won the Academy Award for Best Actor in 2024 for his performance in Oppenheimer.",
+        "avatar": "actors/jzps.jpg"
+    }
+},
+{
+    "model": "actors.actor",
+    "pk": 3,
+    "fields": {
+        "name": "Michael Scofield",
+        "bio": "Wentworth Miller is an American actor and screenwriter best known for his role as Michael Scofield in Prison Break. He also appeared in The Flash and Legends of Tomorrow.",
+        "avatar": "actors/ldfkr.jpg"
+    }
+},
+{
+    "model": "actors.actor",
+    "pk": 4,
+    "fields": {
+        "name": "Harold Perrineau",
+        "bio": "Harold Perrineau is an American actor known for his roles in From, Lost, and The Matrix film series. He plays Boyd Stevens, the sheriff of a mysterious town in From.",
+        "avatar": "actors/fgfddp.jpg"
+    }
+},
+{
+    "model": "actors.actor",
+    "pk": 5,
+    "fields": {
+        "name": "Eion Bailey",
+        "bio": "Eion Bailey is an American actor known for his roles in From, Band of Brothers, and Once Upon a Time. He plays Jim Matthews, a father trying to protect his family and find a way out of the mysterious town.",
+        "avatar": "actors/nvcxf.jpg"
+    }
+},
+{
+    "model": "actors.actor",
+    "pk": 6,
+    "fields": {
+        "name": "Tom Hardy",
+        "bio": "Tom Hardy is a British actor known for his performances in Inception, Venom, The Dark Knight Rises, and Mad Max: Fury Road.",
+        "avatar": "actors/sfseee.jpg"
+    }
+},
+{
+    "model": "actors.actor",
+    "pk": 8,
+    "fields": {
+        "name": "Domhnall Gleeson",
+        "bio": "Domhnall Gleeson is an Irish actor known for his roles in The Revenant, Ex\r\nMachina, About Time, and the Star Wars sequel trilogy.",
+        "avatar": "actors/sdfsd.jpg"
+    }
+},
+{
+    "model": "actors.actor",
+    "pk": 9,
+    "fields": {
+        "name": "Will Poulter",
+        "bio": "Will Poulter is a British actor known for his performances in The Revenant, We're the Millers, The Maze Runner, and Guardians of the Galaxy Vol. 3.",
+        "avatar": "actors/sdfkvc.jpg"
+    }
+},
+{
+    "model": "actors.actor",
+    "pk": 10,
+    "fields": {
+        "name": "Mark Rylance",
+        "bio": "Mark Rylance is an English actor known for his work in Bridge of Spies, Dunkirk, The BFG, and his award-winning stage performances.",
+        "avatar": "actors/sad8.jpg"
+    }
+},
+{
+    "model": "actors.actor",
+    "pk": 11,
+    "fields": {
+        "name": "Kenneth Branagh",
+        "bio": "Kenneth Branagh is a British actor and filmmaker known for his roles in Dunkirk, Harry Potter and the Chamber of Secrets, and Murder on the Orient Express.",
+        "avatar": "actors/dlasev.jpg"
+    }
+},
+{
+    "model": "actors.actor",
+    "pk": 12,
+    "fields": {
+        "name": "Robert Downey Jr",
+        "bio": "Robert Downey Jr. is an American actor and producer known for his roles in Iron Man, Sherlock Holmes, and Oppenheimer. He received critical acclaim for his performance as Lewis Strauss in Oppenheimer.",
+        "avatar": "actors/bvcf.jpg"
+    }
+},
+{
+    "model": "actors.actor",
+    "pk": 13,
+    "fields": {
+        "name": "Emily Blunt",
+        "bio": "Emily Blunt is a British actress known for her performances in The Devil Wears Prada, A Quiet Place, Edge of Tomorrow, and Oppenheimer. In Oppenheimer, she portrays Katherine Oppenheimer, the wife of J. Robert Oppenheimer.",
+        "avatar": "actors/fsdl.jpg"
+    }
+},
+{
+    "model": "actors.actor",
+    "pk": 14,
+    "fields": {
+        "name": "Matthew McConaughey",
+        "bio": "Matthew McConaughey is an American actor and producer known for his versatile performances in films and television. He gained recognition through romantic comedies before taking on more dramatic roles. He won the Academy Award for Best Actor for his performance in Dallas Buyers Club. He is also known for Interstellar, The Wolf of Wall Street, and True Detective.",
+        "avatar": "actors/cvxcp.jpg"
+    }
+},
+{
+    "model": "actors.actor",
+    "pk": 15,
+    "fields": {
+        "name": "Anne Hathaway",
+        "bio": "Anne Hathaway is an American actress known for her performances in films across different genres. She became widely recognized for The Princess Diaries and later starred in successful movies such as The Devil Wears Prada, Les Misérables, and Interstellar. She won the Academy Award for Best Supporting Actress for her role in Les Misérables.",
+        "avatar": "actors/vdlv.jpg"
+    }
+},
+{
+    "model": "actors.actor",
+    "pk": 16,
+    "fields": {
+        "name": "Matt Damon",
+        "bio": "Matt Damon is an American actor, screenwriter, and producer known for his roles in action, drama, and thriller films. He gained international recognition with Good Will Hunting, which earned him an Academy Award for Best Original Screenplay. His notable films include The Bourne series, The Martian, Saving Private Ryan, and Interstellar.",
+        "avatar": "actors/fghkg.jpg"
+    }
+},
+{
+    "model": "actors.actor",
+    "pk": 17,
+    "fields": {
+        "name": "Jessica Chastain",
+        "bio": "Jessica Chastain is an American actress and producer known for her powerful performances in films and television. She gained recognition for her roles in The Help, Zero Dark Thirty, and Interstellar. She won the Academy Award for Best Actress for her performance in The Eyes of Tammy Faye. She is also known for her versatility and work in dramatic films.",
+        "avatar": "actors/hghkt.jpg"
+    }
+},
+{
+    "model": "actors.actor",
+    "pk": 18,
+    "fields": {
+        "name": "Florence Pugh",
+        "bio": "Florence Pugh is a British actress known for her performances in films across different genres. She gained recognition for her roles in Lady Macbeth, Midsommar, and Little Women. She received an Academy Award nomination for Best Supporting Actress for her performance in Little Women. She also starred as Jean Tatlock in Christopher Nolan's Oppenheimer.",
+        "avatar": "actors/mrlyfg.jpg"
+    }
+},
+{
+    "model": "actors.actor",
+    "pk": 19,
+    "fields": {
+        "name": "Joseph Gordon-Levitt",
+        "bio": "Joseph Gordon-Levitt is an American actor and filmmaker known for his versatile performances in film and television. He began his acting career at a young age and gained recognition for his roles in 500 Days of Summer, The Dark Knight Rises, and Inception. In Inception, he played Arthur, a skilled member of Dom Cobb's team.",
+        "avatar": "actors/mhgflm.jpg"
+    }
+},
+{
+    "model": "actors.actor",
+    "pk": 20,
+    "fields": {
+        "name": "Hugh Jackman",
+        "bio": "Hugh Jackman is an Australian actor, singer, and producer known for his versatility and outstanding performances in film, television, and theater. He gained worldwide recognition for playing Wolverine in the X-Men film series. He has also starred in popular movies such as The Greatest Showman, Les Misérables, and The Prestige. Jackman is admired for his talent, charisma, and ability to perform a wide range of roles.",
+        "avatar": "actors/clbff.jpg"
+    }
+},
+{
+    "model": "actors.actor",
+    "pk": 21,
+    "fields": {
+        "name": "Christian Bale",
+        "bio": "Christian Bale is a British actor widely recognized for his dedication to acting and his ability to transform himself for different roles. He gained international fame for portraying Batman in Christopher Nolan's The Dark Knight trilogy. His other notable films include The Fighter, American Psycho, Ford v Ferrari, and The Prestige. Bale is considered one of the most talented actors of his generation.",
+        "avatar": "actors/jhhgl.jpg"
+    }
+},
+{
+    "model": "actors.actor",
+    "pk": 22,
+    "fields": {
+        "name": "Michael Caine",
+        "bio": "Michael Caine is an English actor known for his long and successful career in cinema. He has appeared in numerous acclaimed films, including The Dark Knight trilogy, Inception, Interstellar, and The Prestige. Caine is famous for his distinctive voice, memorable performances, and ability to portray a wide variety of characters. He is regarded as one of the most respected actors in British cinema.",
+        "avatar": "actors/yhT.jpg"
+    }
+},
+{
+    "model": "actors.actor",
+    "pk": 23,
+    "fields": {
+        "name": "Scarlett Johansson",
+        "bio": "Scarlett Johansson is an American actress known for her impressive performances in both independent films and major Hollywood productions. She became internationally famous for playing Black Widow in the Marvel Cinematic Universe. Her notable movies include Lost in Translation, Marriage Story, Lucy, and The Prestige. Johansson is recognized for her versatility, strong screen presence, and successful acting career.",
+        "avatar": "actors/hflgfrws.jpg"
+    }
+},
+{
+    "model": "actors.actor",
+    "pk": 24,
+    "fields": {
+        "name": "Tim Robbins",
+        "bio": "Tim Robbins is an American actor, director, and producer. He is known for his powerful performances in dramatic films and his ability to portray complex characters. He gained worldwide recognition for his role in The Shawshank Redemption.",
+        "avatar": "actors/fdsfs.jpg"
+    }
+},
+{
+    "model": "actors.actor",
+    "pk": 25,
+    "fields": {
+        "name": "Morgan Freeman",
+        "bio": "Morgan Freeman is an acclaimed American actor and narrator known for his deep voice and remarkable performances. He has appeared in many successful films and is widely respected for his contribution to cinema.",
+        "avatar": "actors/fgfds.jpg"
+    }
+},
+{
+    "model": "actors.actor",
+    "pk": 26,
+    "fields": {
+        "name": "Bob Gunton",
+        "bio": "Bob Gunton is an American actor known for portraying authoritative and complex characters in film and television. He is widely recognized for his role as Warden Norton in The Shawshank Redemption.",
+        "avatar": "actors/ScasU.jpg"
+    }
+},
+{
+    "model": "actors.actor",
+    "pk": 27,
+    "fields": {
+        "name": "William Sadler",
+        "bio": "William Sadler is an American actor known for his work in film and television. He has appeared in several popular productions and is recognized for his memorable supporting performances.",
+        "avatar": "actors/gdlds.jpg"
+    }
+},
+{
+    "model": "actors.actor",
+    "pk": 28,
+    "fields": {
+        "name": "Keanu Reeves",
+        "bio": "Keanu Reeves is a Canadian actor known for his performances in action and science-fiction films. He became internationally famous for playing Neo in The Matrix series and has built a successful career in Hollywood.",
+        "avatar": "actors/mgflh.jpg"
+    }
+},
+{
+    "model": "actors.actor",
+    "pk": 29,
+    "fields": {
+        "name": "Laurence Fishburne",
+        "bio": "Laurence Fishburne is an American actor, producer, and director. He is known for his powerful screen presence and memorable roles in films and television, especially his performance as Morpheus in The Matrix.",
+        "avatar": "actors/gdsg.jpg"
+    }
+},
+{
+    "model": "actors.actor",
+    "pk": 30,
+    "fields": {
+        "name": "Carrie-Anne Moss",
+        "bio": "Carrie-Anne Moss is a Canadian actress best known for playing Trinity in The Matrix trilogy. She has appeared in numerous films and television series and is recognized for her strong action performances.",
+        "avatar": "actors/fdgl.jpg"
+    }
+},
+{
+    "model": "actors.actor",
+    "pk": 31,
+    "fields": {
+        "name": "Hugo Weaving",
+        "bio": "Hugo Weaving is an Australian actor known for his performances in science-fiction and fantasy films. He gained worldwide recognition for playing Agent Smith in The Matrix and has appeared in many successful productions.",
+        "avatar": "actors/gdfglk.jpg"
+    }
+},
+{
+    "model": "actors.actor",
+    "pk": 32,
+    "fields": {
+        "name": "Russell Crowe",
+        "bio": "Russell Crowe is a New Zealand-born actor known for his powerful performances in historical dramas and action films. He received international recognition for his role as Maximus in Gladiator.",
+        "avatar": "actors/knlkk.jpg"
+    }
+},
+{
+    "model": "actors.actor",
+    "pk": 33,
+    "fields": {
+        "name": "Joaquin Phoenix",
+        "bio": "Joaquin Phoenix is an American actor known for his versatile performances and ability to portray complex characters. He has received major awards and recognition for his work in dramatic films.",
+        "avatar": "actors/GFhgjn.jpg"
+    }
+},
+{
+    "model": "actors.actor",
+    "pk": 34,
+    "fields": {
+        "name": "Connie Nielsen",
+        "bio": "Connie Nielsen is a Danish actress known for her performances in international films and television productions. She gained recognition for her role as Lucilla in Gladiator.",
+        "avatar": "actors/hgfhgf.jpg"
+    }
+},
+{
+    "model": "actors.actor",
+    "pk": 35,
+    "fields": {
+        "name": "Oliver Reed",
+        "bio": "Oliver Reed was an English actor remembered for his powerful screen presence and memorable performances. He appeared in many historical and dramatic films, including Gladiator.",
+        "avatar": "actors/fsdf.jpg"
+    }
+},
+{
+    "model": "actors.actor",
+    "pk": 36,
+    "fields": {
+        "name": "Jeff Daniels",
+        "bio": "Jeff Daniels is an American actor known for his work in film, television, and theatre. He has played a wide range of characters and is recognized for his performances in both drama and comedy.",
+        "avatar": "actors/irjtreZ.jpg"
+    }
+},
+{
+    "model": "actors.actor",
+    "pk": 37,
+    "fields": {
+        "name": "Chiwetel Ejiofor",
+        "bio": "Chiwetel Ejiofor is a British actor and filmmaker known for his outstanding performances in dramatic and science-fiction films. He has received international recognition for his work in cinema.",
+        "avatar": "actors/fdsA.jpg"
+    }
+},
+{
+    "model": "actors.actor",
+    "pk": 38,
+    "fields": {
+        "name": "Jonah Hill",
+        "bio": "Jonah Hill is an American actor, comedian, and filmmaker known for his performances in comedy and drama. He has appeared in several successful films and is recognized for his versatility.",
+        "avatar": "actors/images.jpg"
+    }
+},
+{
+    "model": "actors.actor",
+    "pk": 39,
+    "fields": {
+        "name": "Margot Robbie",
+        "bio": "Margot Robbie is an Australian actress and producer known for her versatile performances in major Hollywood films. She has gained international recognition for her work in drama, comedy, and action productions.",
+        "avatar": "actors/xck_EvSRxIA.jpg"
+    }
+},
+{
+    "model": "movies.movie",
+    "pk": 1,
+    "fields": {
+        "title": "Inception",
+        "description": 
