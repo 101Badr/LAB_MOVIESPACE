@@ -3,13 +3,31 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/choices.js@11.1.0/public/assets/styles/choices.min.css">
-
-<script src="https://cdn.jsdelivr.net/npm/choices.js@11.1.0/public/assets/scripts/choices.min.js"></script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>{% block title %}MovieSpace{% endblock %}</title>
+
+    <meta name="description" content="Explore movies, discover actors, and share your reviews.">
+
+    <meta property="og:title" content="MovieSpace | Your World of Cinema">
+    <meta property="og:description" content="Explore movies, discover actors, and share your reviews.">
+    <meta property="og:image" content="{{ request.scheme }}://{{ request.get_host }}{% static 'main/images/preview.png' %}">
+    <meta property="og:url" content="{{ request.build_absolute_uri }}">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="MovieSpace">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="MovieSpace | Your World of Cinema">
+    <meta name="twitter:description" content="Explore movies, discover actors, and share your reviews.">
+    <meta name="twitter:image" content="{{ request.scheme }}://{{ request.get_host }}{% static 'main/images/preview.png' %}">
+
+    <link rel="icon" href="{% static 'main/images/favicon.png' %}" type="image/png">
+    <link rel="apple-touch-icon" href="{% static 'main/images/apple-touch-icon.png' %}">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/choices.js@11.1.0/public/assets/styles/choices.min.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/choices.js@11.1.0/public/assets/scripts/choices.min.js"></script>
 
     <link rel="stylesheet" href="{% static 'main/style.css' %}">
 </head>
