@@ -121,7 +121,7 @@
     "pk": 15,
     "fields": {
         "name": "Anne Hathaway",
-        "bio": "Anne Hathaway is an American actress known for her performances in films across different genres. She became widely recognized for The Princess Diaries and later starred in successful movies such as The Devil Wears Prada, Les Mis�rables, and Interstellar. She won the Academy Award for Best Supporting Actress for her role in Les Mis�rables.",
+        "bio": "Anne Hathaway is an American actress known for her performances in films across different genres. She became widely recognized for The Princess Diaries and later starred in successful movies such as The Devil Wears Prada, Les Misérables, and Interstellar. She won the Academy Award for Best Supporting Actress for her role in Les Misérables.",
         "avatar": "actors/vdlv.jpg"
     }
 },
@@ -166,7 +166,7 @@
     "pk": 20,
     "fields": {
         "name": "Hugh Jackman",
-        "bio": "Hugh Jackman is an Australian actor, singer, and producer known for his versatility and outstanding performances in film, television, and theater. He gained worldwide recognition for playing Wolverine in the X-Men film series. He has also starred in popular movies such as The Greatest Showman, Les Mis�rables, and The Prestige. Jackman is admired for his talent, charisma, and ability to perform a wide range of roles.",
+        "bio": "Hugh Jackman is an Australian actor, singer, and producer known for his versatility and outstanding performances in film, television, and theater. He gained worldwide recognition for playing Wolverine in the X-Men film series. He has also starred in popular movies such as The Greatest Showman, Les Misérables, and The Prestige. Jackman is admired for his talent, charisma, and ability to perform a wide range of roles.",
         "avatar": "actors/clbff.jpg"
     }
 },
@@ -346,4 +346,561 @@
     "pk": 1,
     "fields": {
         "title": "Inception",
-        "description": 
+        "description": "تدور أحداث الفيلم حول دوم كوب، وهو شخص محترف في سرقة الأسرار من عقول الآخرين أثناء أحلامهم. يحصل على فرصة للعودة إلى حياته الطبيعية مقابل تنفيذ مهمة معقدة، وهي زرع فكرة جديدة داخل عقل شخص عن طريق التسلل إلى أحلامه. لكن المهمة تصبح أكثر خطورة عندما تختلط الأحلام بالواقع، ويصعب التمييز بينهما.",
+        "release_year": 2010,
+        "category": "sci_fi",
+        "age_rating": "PG-13",
+        "featured_image": "movies/fsdds.jpg",
+        "trailer_url": "https://www.youtube.com/watch?v=Qwe6qXFTdgc",
+        "cast": [
+            1,
+            2,
+            6,
+            19
+        ]
+    }
+},
+{
+    "model": "movies.movie",
+    "pk": 2,
+    "fields": {
+        "title": "Oppenheimer",
+        "description": "يتناول الفيلم حياة العالم الأمريكي روبرت أوبنهايمر، ودوره في قيادة مشروع مانهاتن السري خلال الحرب العالمية الثانية لتطوير أول قنبلة ذرية. كما يستعرض الضغوط العلمية والسياسية والأخلاقية التي واجهها بعد ظهور نتائج هذا الاختراع وتأثيره على العالم",
+        "release_year": 2023,
+        "category": "drama",
+        "age_rating": "18+",
+        "featured_image": "movies/sdsd.jpg",
+        "trailer_url": "https://www.youtube.com/watch?v=bK6ldnjE3Y0",
+        "cast": [
+            2,
+            12,
+            13,
+            18
+        ]
+    }
+},
+{
+    "model": "movies.movie",
+    "pk": 3,
+    "fields": {
+        "title": "The Dark Knight Rises",
+        "description": "بعد مرور ثماني سنوات على اختفاء باتمان، تعيش مدينة غوثام فترة من الهدوء، لكن يظهر عدو خطير يُدعى بين ويهدد بتدمير المدينة. يضطر بروس واين إلى العودة من عزلته ومواجهة ماضيه من أجل إنقاذ غوثام وسكانها",
+        "release_year": 2012,
+        "category": "drama",
+        "age_rating": "PG-13",
+        "featured_image": "movies/dfsdfere.jpg",
+        "trailer_url": "https://www.youtube.com/watch?v=z5Humz3ONgk",
+        "cast": [
+            2,
+            6
+        ]
+    }
+},
+{
+    "model": "movies.movie",
+    "pk": 4,
+    "fields": {
+        "title": "The Revenant",
+        "description": "تدور أحداث الفيلم في القرن التاسع عشر حول المستكشف هيو غلاس، الذي يتعرض لهجوم دب شرس خلال رحلة استكشافية، ثم يتركه رفاقه وحيدًا في البرية بعد إصابته الخطيرة. يبدأ رحلة قاسية من أجل النجاة والعودة، مدفوعًا برغبته في الانتقام",
+        "release_year": 2015,
+        "category": "drama",
+        "age_rating": "18+",
+        "featured_image": "movies/lfdg.jpg",
+        "trailer_url": "https://www.youtube.com/watch?v=LoebZZ8K5N0",
+        "cast": [
+            1,
+            6,
+            8,
+            9
+        ]
+    }
+},
+{
+    "model": "movies.movie",
+    "pk": 5,
+    "fields": {
+        "title": "Dunkirk",
+        "description": "تدور أحداث الفيلم خلال الحرب العالمية الثانية، عندما يجد آلاف الجنود البريطانيين والحلفاء أنفسهم محاصرين على شواطئ مدينة دنكيرك الفرنسية، وسط تهديد قوات العدو. يعرض الفيلم محاولات إنقاذ الجنود عبر البر والبحر والجو، في سباق مع الوقت من أجل النجاة",
+        "release_year": 2017,
+        "category": "action",
+        "age_rating": "PG-13",
+        "featured_image": "movies/efds.jpg",
+        "trailer_url": "https://www.youtube.com/watch?v=T7O7BtBnsG4",
+        "cast": [
+            2,
+            6,
+            10,
+            11
+        ]
+    }
+},
+{
+    "model": "movies.movie",
+    "pk": 6,
+    "fields": {
+        "title": "Interstellar",
+        "description": "تدور أحداث الفيلم في مستقبل تواجه فيه الأرض أزمة بيئية تهدد بقاء البشرية، حيث يتم اختيار الطيار السابق كوبر لقيادة مهمة فضائية خطيرة عبر ثقب دودي بحثًا عن كوكب صالح للحياة. وخلال رحلته بين المجرات، يواجه الفريق تحديات تتعلق بالزمن والجاذبية والتضحية، بينما يحاول كوبر إيجاد طريقة للعودة إلى عائلته وإنقاذ مستقبل البشرية",
+        "release_year": 2014,
+        "category": "sci_fi",
+        "age_rating": "PG-13",
+        "featured_image": "movies/gdfd.jpg",
+        "trailer_url": "https://www.youtube.com/watch?v=nyc6RJEEe0U",
+        "cast": [
+            14,
+            15,
+            16,
+            17
+        ]
+    }
+},
+{
+    "model": "movies.movie",
+    "pk": 7,
+    "fields": {
+        "title": "The Prestige",
+        "description": "In the late 19th century, two rival magicians become obsessed with creating the ultimate illusion. Their intense competition leads to secrets, sacrifices, and unexpected consequences that change their lives forever.",
+        "release_year": 2006,
+        "category": "drama",
+        "age_rating": "PG-13",
+        "featured_image": "movies/kgfdr.jpg",
+        "trailer_url": "https://www.youtube.com/watch?v=o4gHCmTQDVI",
+        "cast": [
+            20,
+            21,
+            22,
+            23
+        ]
+    }
+},
+{
+    "model": "movies.movie",
+    "pk": 8,
+    "fields": {
+        "title": "The Shawshank Redemption",
+        "description": "Andy Dufresne, a banker wrongly convicted of murder, is sentenced to life in prison. Inside Shawshank Prison, he forms a strong friendship with fellow inmate Red. Through hope, patience, and determination, Andy finds a way to survive and change the lives of those around him.",
+        "release_year": 1994,
+        "category": "drama",
+        "age_rating": "18+",
+        "featured_image": "movies/dglgdd.jpg",
+        "trailer_url": "https://www.youtube.com/watch?v=PLl99DlL6b4",
+        "cast": [
+            24,
+            25,
+            26,
+            27
+        ]
+    }
+},
+{
+    "model": "movies.movie",
+    "pk": 9,
+    "fields": {
+        "title": "The Matrix",
+        "description": "Thomas Anderson, a computer programmer known as Neo, discovers that the world he lives in is actually a simulated reality controlled by intelligent machines. With the help of a mysterious group of rebels, he begins to uncover the truth and fight for humanity's freedom.",
+        "release_year": 1999,
+        "category": "sci_fi",
+        "age_rating": "18+",
+        "featured_image": "movies/mvxcv.jpg",
+        "trailer_url": "https://www.youtube.com/watch?v=D4eJx-0g3Do",
+        "cast": [
+            28,
+            29,
+            30,
+            31
+        ]
+    }
+},
+{
+    "model": "movies.movie",
+    "pk": 10,
+    "fields": {
+        "title": "Gladiator",
+        "description": "Maximus, a respected Roman general, is betrayed by the ambitious Commodus and loses everything he loves. Forced into slavery, he becomes a gladiator and fights his way through the arena, seeking justice and revenge while inspiring the people of Rome.",
+        "release_year": 2000,
+        "category": "action",
+        "age_rating": "18+",
+        "featured_image": "movies/kygdl.jpg",
+        "trailer_url": "https://www.youtube.com/watch?v=P5ieIbInFpg",
+        "cast": [
+            32,
+            33,
+            34,
+            35
+        ]
+    }
+},
+{
+    "model": "movies.movie",
+    "pk": 11,
+    "fields": {
+        "title": "The Martian",
+        "description": "During a mission to Mars, astronaut Mark Watney is presumed dead and accidentally left behind by his crew. Alone on the planet, he must use his scientific knowledge, creativity, and determination to survive while NASA works on a dangerous rescue mission.",
+        "release_year": 2015,
+        "category": "sci_fi",
+        "age_rating": "PG-13",
+        "featured_image": "movies/dsfdsvl.jpg",
+        "trailer_url": "https://www.youtube.com/watch?v=ej3ioOneTy8",
+        "cast": [
+            16,
+            17,
+            36,
+            37
+        ]
+    }
+},
+{
+    "model": "movies.movie",
+    "pk": 12,
+    "fields": {
+        "title": "The Wolf of Wall Street",
+        "description": "Jordan Belfort is a young stockbroker who builds a wealthy and extravagant lifestyle through aggressive sales tactics and financial corruption. As his success grows, so do his greed and reckless behavior, eventually attracting the attention of federal investigators.",
+        "release_year": 2013,
+        "category": "drama",
+        "age_rating": "18+",
+        "featured_image": "movies/frtre.jpg",
+        "trailer_url": "https://www.youtube.com/watch?v=iszwuX1AK6A",
+        "cast": [
+            1,
+            14,
+            38,
+            39
+        ]
+    }
+},
+{
+    "model": "movies.movieimage",
+    "pk": 1,
+    "fields": {
+        "movie": 2,
+        "image": "movies/gallery/sfsdf.jpg"
+    }
+},
+{
+    "model": "movies.movieimage",
+    "pk": 2,
+    "fields": {
+        "movie": 2,
+        "image": "movies/gallery/seldp.jpg"
+    }
+},
+{
+    "model": "movies.movieimage",
+    "pk": 3,
+    "fields": {
+        "movie": 2,
+        "image": "movies/gallery/sdkre.jpg"
+    }
+},
+{
+    "model": "movies.movieimage",
+    "pk": 4,
+    "fields": {
+        "movie": 1,
+        "image": "movies/gallery/lgftle.jpg"
+    }
+},
+{
+    "model": "movies.movieimage",
+    "pk": 6,
+    "fields": {
+        "movie": 1,
+        "image": "movies/gallery/fljyltt.jpg"
+    }
+},
+{
+    "model": "movies.movieimage",
+    "pk": 7,
+    "fields": {
+        "movie": 1,
+        "image": "movies/gallery/czxcx_QrPEX1h.jpg"
+    }
+},
+{
+    "model": "movies.movieimage",
+    "pk": 8,
+    "fields": {
+        "movie": 3,
+        "image": "movies/gallery/yrtr.jpg"
+    }
+},
+{
+    "model": "movies.movieimage",
+    "pk": 9,
+    "fields": {
+        "movie": 3,
+        "image": "movies/gallery/ykrt.jpg"
+    }
+},
+{
+    "model": "movies.movieimage",
+    "pk": 10,
+    "fields": {
+        "movie": 3,
+        "image": "movies/gallery/ytr6.jpg"
+    }
+},
+{
+    "model": "movies.movieimage",
+    "pk": 11,
+    "fields": {
+        "movie": 4,
+        "image": "movies/gallery/hjrlt4.jpg"
+    }
+},
+{
+    "model": "movies.movieimage",
+    "pk": 12,
+    "fields": {
+        "movie": 4,
+        "image": "movies/gallery/gfnry.jpg"
+    }
+},
+{
+    "model": "movies.movieimage",
+    "pk": 13,
+    "fields": {
+        "movie": 4,
+        "image": "movies/gallery/ldsr.jpg"
+    }
+},
+{
+    "model": "movies.movieimage",
+    "pk": 14,
+    "fields": {
+        "movie": 5,
+        "image": "movies/gallery/ytrl.jpg"
+    }
+},
+{
+    "model": "movies.movieimage",
+    "pk": 15,
+    "fields": {
+        "movie": 5,
+        "image": "movies/gallery/rklr.jpg"
+    }
+},
+{
+    "model": "movies.movieimage",
+    "pk": 16,
+    "fields": {
+        "movie": 5,
+        "image": "movies/gallery/dfssd.jpg"
+    }
+},
+{
+    "model": "movies.movieimage",
+    "pk": 17,
+    "fields": {
+        "movie": 6,
+        "image": "movies/gallery/fDJKyDYqcDMn2vAzTpe6gK.jpg"
+    }
+},
+{
+    "model": "movies.movieimage",
+    "pk": 18,
+    "fields": {
+        "movie": 6,
+        "image": "movies/gallery/mQXdkKWctDqsAwadBnhzPR.jpg"
+    }
+},
+{
+    "model": "movies.movieimage",
+    "pk": 19,
+    "fields": {
+        "movie": 6,
+        "image": "movies/gallery/gdff._V1_.jpg"
+    }
+},
+{
+    "model": "movies.movieimage",
+    "pk": 20,
+    "fields": {
+        "movie": 7,
+        "image": "movies/gallery/gdslla.jpg"
+    }
+},
+{
+    "model": "movies.movieimage",
+    "pk": 21,
+    "fields": {
+        "movie": 7,
+        "image": "movies/gallery/lgds.jpg"
+    }
+},
+{
+    "model": "movies.movieimage",
+    "pk": 22,
+    "fields": {
+        "movie": 7,
+        "image": "movies/gallery/hnhj.jpg"
+    }
+},
+{
+    "model": "movies.movieimage",
+    "pk": 23,
+    "fields": {
+        "movie": 7,
+        "image": "movies/gallery/ykuy.jpg"
+    }
+},
+{
+    "model": "movies.movieimage",
+    "pk": 24,
+    "fields": {
+        "movie": 12,
+        "image": "movies/gallery/i1k5l3QcJYUPkHi3CtrK7iRIE4V.webp"
+    }
+},
+{
+    "model": "movies.movieimage",
+    "pk": 25,
+    "fields": {
+        "movie": 12,
+        "image": "movies/gallery/4J6180LLE5y3k8s3BpZeNJI1uvG.webp"
+    }
+},
+{
+    "model": "movies.movieimage",
+    "pk": 26,
+    "fields": {
+        "movie": 12,
+        "image": "movies/gallery/o3Cg114mFhh6dV5QCG2TI5z5A6L.webp"
+    }
+},
+{
+    "model": "movies.movieimage",
+    "pk": 27,
+    "fields": {
+        "movie": 12,
+        "image": "movies/gallery/yFQacHg8Ay8B3UG3rSYFhmcA4h5.webp"
+    }
+},
+{
+    "model": "movies.movieimage",
+    "pk": 28,
+    "fields": {
+        "movie": 11,
+        "image": "movies/gallery/i4Q8cSh782JxAwzHpEHFXtE6afP.webp"
+    }
+},
+{
+    "model": "movies.movieimage",
+    "pk": 29,
+    "fields": {
+        "movie": 11,
+        "image": "movies/gallery/2Ms4EBSzqy413hjTGwtrHTgBWiJ.webp"
+    }
+},
+{
+    "model": "movies.movieimage",
+    "pk": 30,
+    "fields": {
+        "movie": 11,
+        "image": "movies/gallery/79s02GrDGZcdrinqvi8SlYqzV50.webp"
+    }
+},
+{
+    "model": "movies.movieimage",
+    "pk": 31,
+    "fields": {
+        "movie": 11,
+        "image": "movies/gallery/mP099tteey5uJrEbbvmqwevaqp1.webp"
+    }
+},
+{
+    "model": "movies.movieimage",
+    "pk": 32,
+    "fields": {
+        "movie": 10,
+        "image": "movies/gallery/hND7xAaxxBgaIspp9iMsaEXOSTz.webp"
+    }
+},
+{
+    "model": "movies.movieimage",
+    "pk": 33,
+    "fields": {
+        "movie": 10,
+        "image": "movies/gallery/qC2J4aSe6NziW3s6fQNqse7RFf7.webp"
+    }
+},
+{
+    "model": "movies.movieimage",
+    "pk": 34,
+    "fields": {
+        "movie": 10,
+        "image": "movies/gallery/y2x0CdXCQy5zdw2b9pgqT5i7M76.webp"
+    }
+},
+{
+    "model": "movies.movieimage",
+    "pk": 35,
+    "fields": {
+        "movie": 10,
+        "image": "movies/gallery/5CaiOjxNWerBVJeKLnd2ngAH8Xi.webp"
+    }
+},
+{
+    "model": "movies.movieimage",
+    "pk": 36,
+    "fields": {
+        "movie": 9,
+        "image": "movies/gallery/lrtSb1skJayPydZk0OSMAKjBOVe.webp"
+    }
+},
+{
+    "model": "movies.movieimage",
+    "pk": 38,
+    "fields": {
+        "movie": 9,
+        "image": "movies/gallery/8K9qHeM6G6QjQN0C5XKFGvK5lzM_DG4S4wW.webp"
+    }
+},
+{
+    "model": "movies.movieimage",
+    "pk": 39,
+    "fields": {
+        "movie": 9,
+        "image": "movies/gallery/m8jVrOxO0ZpGXRgauzfqSGoJGc0.webp"
+    }
+},
+{
+    "model": "movies.movieimage",
+    "pk": 40,
+    "fields": {
+        "movie": 9,
+        "image": "movies/gallery/zaPzgyxua4ieJUKYR1WSX6f5VMQ.webp"
+    }
+},
+{
+    "model": "movies.movieimage",
+    "pk": 41,
+    "fields": {
+        "movie": 8,
+        "image": "movies/gallery/3062.webp"
+    }
+},
+{
+    "model": "movies.movieimage",
+    "pk": 42,
+    "fields": {
+        "movie": 8,
+        "image": "movies/gallery/the-shawshank-redemption.avif"
+    }
+},
+{
+    "model": "movies.movieimage",
+    "pk": 43,
+    "fields": {
+        "movie": 8,
+        "image": "movies/gallery/0916_shawshank.jpg"
+    }
+},
+{
+    "model": "movies.movieimage",
+    "pk": 44,
+    "fields": {
+        "movie": 8,
+        "image": "movies/gallery/the-shawshank-redemption-ss3.jpg"
+    }
+}
+]
