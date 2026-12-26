@@ -1,6 +1,7 @@
-from django.db import models
-from actors.models import Actor
 from django.conf import settings
+from django.db import models
+
+from actors.models import Actor
 
 
 class Movie(models.Model):

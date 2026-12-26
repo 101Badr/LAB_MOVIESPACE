@@ -1,15 +1,16 @@
-from django.shortcuts import render, get_object_or_404, redirect
-from django.views.decorators.http import require_POST
-from .models import Movie, MovieImage, Review
-from django.db.models import Avg, Count
-from django.core.paginator import Paginator
-from .forms import MovieForm, ReviewForm, MovieImageForm
-from urllib.parse import urlparse, parse_qs
-from django.contrib import messages
-from django.contrib.auth.views import redirect_to_login
-from django.contrib.auth.decorators import login_required
-from django.core.exceptions import PermissionDenied
+from urllib.parse import parse_qs, urlparse
 
+from django.contrib import messages
+from django.contrib.auth.decorators import login_required
+from django.contrib.auth.views import redirect_to_login
+from django.core.exceptions import PermissionDenied
+from django.core.paginator import Paginator
+from django.db.models import Avg, Count
+from django.shortcuts import get_object_or_404, redirect, render
+from django.views.decorators.http import require_POST
+
+from .forms import MovieForm, MovieImageForm, ReviewForm
+from .models import Movie, MovieImage, Review
 
 
 def all_movies(request):

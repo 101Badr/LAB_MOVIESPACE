@@ -1,5 +1,6 @@
 from django.contrib import admin
-from .models import Movie, Review, MovieImage
+
+from .models import Movie, MovieImage, Review
 
 
 @admin.register(Movie)

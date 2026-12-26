@@ -1,17 +1,18 @@
-from django.shortcuts import render, redirect
-from django.db.models import Count
-from django.contrib.auth.forms import UserCreationForm
-from django.contrib.auth.decorators import login_required
 from django.contrib import messages
+from django.contrib.auth.decorators import login_required
+from django.contrib.auth.forms import UserCreationForm
 from django.db import transaction
-
-from movies.models import Movie, Review
-from actors.models import Actor
-from .models import Profile
-from .forms import UserUpdateForm, ProfileUpdateForm
-from django.shortcuts import get_object_or_404
-from .forms import ReviewUpdateForm
+from django.db.models import Count
+from django.shortcuts import get_object_or_404, redirect, render
 from django.views.decorators.http import require_POST
+
+from actors.models import Actor
+from movies.models import Movie, Review
+
+from .forms import ProfileUpdateForm, ReviewUpdateForm, UserUpdateForm
+from .models import Profile
+
+
 def home(request):
 
     recent_movies = Movie.objects.order_by("-release_year")[:4]
